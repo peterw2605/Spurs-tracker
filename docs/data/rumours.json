@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-07T00:19:26.371Z",
+  "generatedAt": "2026-12-07T13:39:19.816Z",
   "counts": {
-    "rumours": 10,
-    "incoming": 4,
-    "outgoing": 6,
+    "rumours": 6,
+    "incoming": 2,
+    "outgoing": 4,
     "done": 0,
-    "articles": 182,
-    "transferArticles": 87,
+    "articles": 125,
+    "transferArticles": 60,
     "likely": 0
   },
   "model": {
     "type": "heuristic + LLM review",
     "llm": {
       "model": "gpt-5.6-luna",
-      "sent": 3,
-      "reusedFromCache": 9,
+      "sent": 4,
+      "reusedFromCache": 5,
       "deferred": 0,
-      "adjusted": 0,
-      "discarded": 2
+      "adjusted": 1,
+      "discarded": 3
     }
   },
   "sources": [
@@ -45,32 +45,33 @@
     {
       "name": "Evening Standard — Tottenham",
       "ok": true,
-      "itemCount": 11
+      "itemCount": 12
     },
     {
       "name": "Google News — Tottenham transfer",
-      "ok": true,
-      "itemCount": 61
+      "ok": false,
+      "itemCount": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News — Spurs transfer news",
       "ok": true,
-      "itemCount": 9
+      "itemCount": 13
     },
     {
       "name": "Google News — Tottenham sign",
       "ok": true,
-      "itemCount": 19
+      "itemCount": 18
     },
     {
       "name": "Google News — Tottenham exit",
       "ok": true,
-      "itemCount": 27
+      "itemCount": 28
     },
     {
       "name": "Google News — Tottenham medical/agreed",
       "ok": true,
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "name": "Google News — Tottenham loan",
@@ -89,7 +90,7 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 33,
-      "logit": -1.7426,
+      "logit": -1.743,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -100,7 +101,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0074,
+        "evidenceSum": 0.007,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 0,
@@ -116,8 +117,8 @@
           "publishedAt": "2026-11-18T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.237,
-          "contribution": 0.0074
+          "recency": 0.227,
+          "contribution": 0.007
         }
       ],
       "latestAt": "2026-11-18T08:00:00.000Z",
@@ -130,8 +131,8 @@
         "redirectedFrom": null
       },
       "confirmedAt": null,
-      "previousProbability": 18,
-      "change": 15,
+      "previousProbability": 33,
+      "change": 0,
       "isNew": false,
       "history": [
         {
@@ -245,6 +246,10 @@
         {
           "t": 1796602766371,
           "p": 33
+        },
+        {
+          "t": 1796650759816,
+          "p": 33
         }
       ]
     },
@@ -258,8 +263,8 @@
         "Crystal Palace",
         "Sunderland"
       ],
-      "probability": 27,
-      "logit": -0.9768,
+      "probability": 31,
+      "logit": -0.995,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -270,25 +275,14 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.2732,
+        "evidenceSum": 0.255,
         "corroboration": 0.5,
-        "distinctOutlets": 11,
-        "tier1Outlets": 2,
-        "totalArticles": 16,
+        "distinctOutlets": 8,
+        "tier1Outlets": 1,
+        "totalArticles": 12,
         "confirmedFloorApplied": false
       },
       "evidence": [
-        {
-          "outlet": "Spurs Web",
-          "tier": 4,
-          "headline": "'Leave him alone' - Dwight Yorke begs Man United not to give Tottenham money for Richarlison",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFl4VDN1SFA2OUxpQ2ktT3p0bkFWZWpmLXUyNHU3R2JHaXdNRFlncUU1WGc3WkJQSlZscjFZalNMRVV4alVhc1lsc21KTC1fYnZwUDg4QVZHWG82QnNHa2Z4dS02bHZhU1JSaTRFQWt1alllQmsyV29VdEw3aDc2eHpoYXQtc3FwTmZvSzlFR0xUdzB6SEZpdEdnM0F2WTZQRDVGSUo0M3FHZV9OMDV4Y3RhdTNreWZjQ0lIUWN0VWY2WTE5?oc=5",
-          "publishedAt": "2026-12-05T21:30:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.918,
-          "contribution": 0.0016
-        },
         {
           "outlet": "懂球帝",
           "tier": 4,
@@ -297,19 +291,19 @@
           "publishedAt": "2026-12-05T11:50:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.889,
-          "contribution": 0.0109
+          "recency": 0.852,
+          "contribution": 0.0105
         },
         {
           "outlet": "Goal.com",
           "tier": 2,
           "headline": "Richarlison drops MAJOR Tottenham exit hint on social media as Manchester United links intensify",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSF9HV0FBUzVRTmlIdEs3UU8wY3ZHT055czE4OFNwTEctRW9NUWo0RXB1N2FocmRJWjhyNnRWWG1NbFNCR25obmFYS2Rrajh2M0VjeFVUcW42ZnJJNENBWEpQVURlcFpXM1hrSkRTSHA0Q3E4dUdqdFNuV3ZLLXZIT01ZamdDZ244bm9RSEdHWF9SZHN5NW9HTHBCd290RWhNZmh3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlZhWFc0T01ubWNoT2VGNE92UFhkQmsyRGdvdk82bGhteGlRZjlFamxDWGd5UnphdjdDUm54UE9YQ1gwb1N1aFNacmFPYUF1aDVHRVRseGlZYXZySjlCdENGekpneTc3RzdUYmtEdTdvNlN2Qkx4RWR4enEyYjBBZXlYZ08xS2pzbU9FZkhWNFpLZElJSmdjNUY4aUk1X00?oc=5",
           "publishedAt": "2026-12-04T11:15:54.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.822,
-          "contribution": 0.0728
+          "recency": 0.788,
+          "contribution": 0.0698
         },
         {
           "outlet": "Yahoo",
@@ -319,8 +313,8 @@
           "publishedAt": "2026-12-04T11:15:54.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.822,
-          "contribution": 0.0311
+          "recency": 0.788,
+          "contribution": 0.0298
         },
         {
           "outlet": "The Sun",
@@ -330,8 +324,8 @@
           "publishedAt": "2026-12-02T17:59:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.72,
-          "contribution": 0.0032
+          "recency": 0.69,
+          "contribution": 0.0034
         },
         {
           "outlet": "Yahoo Sports",
@@ -341,8 +335,8 @@
           "publishedAt": "2026-12-01T22:13:47.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.676,
-          "contribution": 0.0209
+          "recency": 0.648,
+          "contribution": 0.02
         },
         {
           "outlet": "Sky Sports",
@@ -352,8 +346,8 @@
           "publishedAt": "2026-11-30T23:10:27.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.628,
-          "contribution": 0.1193
+          "recency": 0.601,
+          "contribution": 0.1143
         },
         {
           "outlet": "ESPN",
@@ -363,19 +357,8 @@
           "publishedAt": "2026-11-30T09:03:00.000Z",
           "stage": "Named in a roundup",
           "cooler": null,
-          "recency": 0.6,
-          "contribution": 0.0062
-        },
-        {
-          "outlet": "Evening Standard",
-          "tier": 2,
-          "headline": "Richarlison’s agent issues update on Tottenham transfer plans",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSFF6Zmd4WHJrLUtRWUhSWkllU0hlZVBXbWRtR3pDYXlkNXM5aGV4ZjhTNFpua1kyX1ViR1lydFlzWGMtXzc0V2xMYzR0V1NrZjBHbG1uMTlhZlVfRGR1SGRON2NRQlJTZ2NpQjhzNDViRldTbkJhM1p6V1E5aUQ4dDdOMU83SXJGWWNmSk5JWVFHaXo0a2c?oc=5",
-          "publishedAt": "2026-11-25T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.407,
-          "contribution": 0.0037
+          "recency": 0.575,
+          "contribution": 0.0059
         },
         {
           "outlet": "TribalFootball",
@@ -385,39 +368,24 @@
           "publishedAt": "2026-11-21T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.299,
-          "contribution": 0.001
-        },
-        {
-          "outlet": "BBC Sport",
-          "tier": 1,
-          "headline": "Tottenham transfer rumours: Richarlison",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZdXllRXRNdXM4ZkVBZ1RDT09SbVZPWkFWMjVhMWxPdmpreGNrVW9zVlk3ZThCNnczbl85UnlHUmpTUjAxVFBwZ2VKdGxyOF9IRnNNbUZKelBqUDJwOUM3SXZId0FWcE1l?oc=5",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.22,
-          "contribution": 0.0025
+          "recency": 0.286,
+          "contribution": 0.0013
         }
       ],
-      "latestAt": "2026-12-05T21:45:13.000Z",
-      "earliestAt": "2026-11-17T08:00:00.000Z",
+      "latestAt": "2026-12-05T11:50:00.000Z",
+      "earliestAt": "2026-11-20T08:00:00.000Z",
       "heuristicProbability": 27,
       "llm": {
-        "adjustment": 0,
-        "note": "Multiple reports link Richarlison with a January departure from Tottenham.",
+        "adjustment": 4,
+        "note": "Multiple reports link Richarlison with a January departure, though Tottenham may resist or demand a cut-price sale.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
       "confirmedAt": null,
-      "previousProbability": 39,
-      "change": -12,
+      "previousProbability": 36,
+      "change": -5,
       "isNew": false,
       "history": [
-        {
-          "t": 1794378855194,
-          "p": 15
-        },
         {
           "t": 1794417178576,
           "p": 15
@@ -653,6 +621,10 @@
         {
           "t": 1796602766371,
           "p": 27
+        },
+        {
+          "t": 1796650759816,
+          "p": 31
         }
       ]
     },
@@ -665,7 +637,7 @@
         "Rangers"
       ],
       "probability": 17,
-      "logit": -1.7262,
+      "logit": -1.7267,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -676,7 +648,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0238,
+        "evidenceSum": 0.0233,
         "corroboration": 0,
         "distinctOutlets": 2,
         "tier1Outlets": 0,
@@ -692,8 +664,8 @@
           "publishedAt": "2026-11-26T09:24:08.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.441,
-          "contribution": 0.0141
+          "recency": 0.423,
+          "contribution": 0.0097
         },
         {
           "outlet": "Yahoo Sports",
@@ -704,7 +676,7 @@
           "stage": "Interest / link",
           "cooler": null,
           "recency": 0.2,
-          "contribution": 0.0097
+          "contribution": 0.0136
         }
       ],
       "latestAt": "2026-11-26T09:24:08.000Z",
@@ -717,8 +689,8 @@
         "redirectedFrom": null
       },
       "confirmedAt": null,
-      "previousProbability": 19,
-      "change": -2,
+      "previousProbability": 17,
+      "change": 0,
       "isNew": false,
       "history": [
         {
@@ -884,6 +856,10 @@
         {
           "t": 1796602766371,
           "p": 17
+        },
+        {
+          "t": 1796650759816,
+          "p": 17
         }
       ]
     },
@@ -896,7 +872,7 @@
         "Liverpool"
       ],
       "probability": 16,
-      "logit": -1.6768,
+      "logit": -1.6798,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -907,7 +883,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0732,
+        "evidenceSum": 0.0702,
         "corroboration": 0,
         "distinctOutlets": 2,
         "tier1Outlets": 0,
@@ -923,8 +899,8 @@
           "publishedAt": "2026-12-06T09:00:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.952,
-          "contribution": 0.0647
+          "recency": 0.912,
+          "contribution": 0.062
         },
         {
           "outlet": "Yahoo Sports",
@@ -934,8 +910,8 @@
           "publishedAt": "2026-12-02T10:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.702,
-          "contribution": 0.0085
+          "recency": 0.672,
+          "contribution": 0.0082
         }
       ],
       "latestAt": "2026-12-06T09:00:00.000Z",
@@ -963,377 +939,68 @@
         {
           "t": 1796602766371,
           "p": 16
+        },
+        {
+          "t": 1796650759816,
+          "p": 16
         }
       ]
     },
     {
-      "id": "out-dominic-solanke",
-      "player": "Dominic Solanke",
+      "id": "out-pedro-porro",
+      "player": "Pedro Porro",
       "direction": "out",
       "directionConfidence": 1,
-      "clubs": [
-        "Arsenal"
-      ],
+      "clubs": [],
       "probability": 15,
-      "logit": -1.7309,
+      "logit": -1.7473,
       "done": false,
       "confirmedBy": [],
       "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
+        "id": "roundup",
+        "label": "Named in a roundup",
         "value": 0.05
       },
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0191,
+        "evidenceSum": 0.0027,
         "corroboration": 0,
-        "distinctOutlets": 3,
+        "distinctOutlets": 2,
         "tier1Outlets": 0,
-        "totalArticles": 3,
+        "totalArticles": 2,
         "confirmedFloorApplied": false
       },
       "evidence": [
         {
-          "outlet": "Yahoo",
-          "tier": 3,
-          "headline": "Sources: Tottenham work on new striker signing, Dominic Solanke plan revealed",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMy0tZ1VLWE9wMUppSjk4c01sWjBBd1pEaVpNcHpmVlRPWm1nOEt5Y0tnWWhIbFIwdW1xdlBmOG5Ucjc5Y084d2d2Z2xJMXFPVjlfbTVQVWtpZng0cHZaWXBYc2RCZGRrempKSk0td0ozUWtCMU1uZTRDcjBHSjNjN2hObjg2aFM2cnRpRGhDajlSVGM?oc=5",
-          "publishedAt": "2026-12-04T06:50:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.81,
-          "contribution": 0.0138
-        },
-        {
-          "outlet": "football.london",
-          "tier": 2,
-          "headline": "Johan Lange gets Tottenham transfer instruction as Arsenal star backed to unlock Dominic Solanke",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWF9ETGpkNkFVd2M4ZmFLSjljb3JKaXZHbEZySXpNa1IzRHlVWlJtRnRLUF9UeHJJNHBfcHlqUVdCYl9tRXhHTmhQQmlXX0lCeVJsQTNYTnEtN0locUUydTRzZzdWUkVWaEFhN1ROVXZOUUtEUmIzbTloTzIyc3lIY1VoM3RnbmhNUnRDWUJNeVFJUWxxSXBpNlh3ZjQxR3fSAaQBQVVfeXFMUDFudEEtMmNHLWgwS3o3dXVtNFg0djM4RVRGXzJ1Y2c4NW1sWlEwZC1yaW9HSW1mMGtsWmwxei15V2Y4SzdzYy1DQmlZRFlFYWxZcURYNUhiVVVCVG0wSVA3MVE5ODhXQlg3OTRJRmRFeTZTVVU2d010SXplRFg5X2EwTlZHUXdzY1Vkam5jMU1kU2dfMmFIM1VfTjlrVzRiUE5Ybjg?oc=5",
-          "publishedAt": "2026-11-15T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.2,
-          "contribution": 0.0044
-        },
-        {
-          "outlet": "AOL.co.uk",
+          "outlet": "Liverpool FC",
           "tier": 4,
-          "headline": "Johan Lange gets Tottenham transfer instruction as Arsenal star backed to unlock Dominic Solanke",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWE9NZklVa2ppNFlFWkJyT1o5a2FuekZmeENIZkxKNHVWZFZpQTNHbmt5QWt6RWRFbXZpemY2QXczU0RTLWlHNU9oY2UzMVBPY3JRc2MwTE4xM3puMzJKY0l4Q01DUURXTzM0YkZyU01KUmM0WGlwRTBGY2ZZNmdkT1VucENlWVhz?oc=5",
-          "publishedAt": "2026-11-15T08:00:00.000Z",
+          "headline": "Tottenham braced for Pedro Porro bidding war as Liverpool, Man City and Chelsea circle for record-breaking transfer",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcFlId0hJVmFKU0FfQ0tUSk5QRFlTcUNoeldXRTgzY1I5ZkNMcldsV2Q5Zjl4dVhnY01ydlZsdWlUam9XWmIwejFPYVV0Y05vejVkNVUwYzdpaVhScnR1WnRoUmd1QXVmQVhPZHQzaHJoQVRvSDI3NUlWdVdSYTBseEZqZGpGdUxaZE93QkJXaXNYdk5wa0NGdzZMU0lDWU1QLUdxamJQbDg0cGN6dG8wWHhGWXVIcWItUi1ZQTdwVk9ENnhJcjRyY3Z4bWluTThSQVpIV0RHU3Yyb21QODc1Vw?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "stage": "Named in a roundup",
+          "cooler": null,
+          "recency": 0.2,
+          "contribution": 0.0016
+        },
+        {
+          "outlet": "懂球帝",
+          "tier": 4,
+          "headline": "Pedro Porro says Tottenham exit for Spain return is 'no secret'",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uYll0Y2cwSHhSb19LeEJ3MWJpUENfSmJrbHU2SVkxRWpoOU1FaFNrSWxSTlpSaWFLLUhJSktGaG04TkF6NDYtT2JBUk9DNG8?oc=5",
+          "publishedAt": "2026-11-11T15:50:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
           "recency": 0.2,
-          "contribution": 0.0009
+          "contribution": 0.0011
         }
       ],
-      "latestAt": "2026-12-04T06:50:00.000Z",
-      "earliestAt": "2026-11-15T08:00:00.000Z",
+      "latestAt": "2026-11-12T08:00:00.000Z",
+      "earliestAt": "2026-11-11T15:50:00.000Z",
       "heuristicProbability": 15,
       "llm": {
         "adjustment": 0,
-        "note": "Headlines connect Solanke with Tottenham’s striker plans, but provide no clear evidence of an impending departure.",
-        "renamedFrom": null,
-        "redirectedFrom": null
-      },
-      "confirmedAt": null,
-      "previousProbability": 16,
-      "change": -1,
-      "isNew": false,
-      "history": [
-        {
-          "t": 1792731471647,
-          "p": 19
-        },
-        {
-          "t": 1792755887204,
-          "p": 19
-        },
-        {
-          "t": 1792790855104,
-          "p": 15
-        },
-        {
-          "t": 1792816975535,
-          "p": 15
-        },
-        {
-          "t": 1792840114976,
-          "p": 15
-        },
-        {
-          "t": 1792857632611,
-          "p": 15
-        },
-        {
-          "t": 1792883930424,
-          "p": 16
-        },
-        {
-          "t": 1792903733014,
-          "p": 15
-        },
-        {
-          "t": 1792928327212,
-          "p": 15
-        },
-        {
-          "t": 1792945715693,
-          "p": 15
-        },
-        {
-          "t": 1792961704558,
-          "p": 15
-        },
-        {
-          "t": 1792970311441,
-          "p": 15
-        },
-        {
-          "t": 1792990444401,
-          "p": 33
-        },
-        {
-          "t": 1793020272738,
-          "p": 33
-        },
-        {
-          "t": 1793046743520,
-          "p": 33
-        },
-        {
-          "t": 1793061005606,
-          "p": 17
-        },
-        {
-          "t": 1793091909506,
-          "p": 16
-        },
-        {
-          "t": 1793114619946,
-          "p": 16
-        },
-        {
-          "t": 1793139564621,
-          "p": 16
-        },
-        {
-          "t": 1793166551903,
-          "p": 15
-        },
-        {
-          "t": 1793192563526,
-          "p": 15
-        },
-        {
-          "t": 1793218774301,
-          "p": 13
-        },
-        {
-          "t": 1793235626623,
-          "p": 16
-        },
-        {
-          "t": 1793298626406,
-          "p": 18
-        },
-        {
-          "t": 1793322321536,
-          "p": 16
-        },
-        {
-          "t": 1793354838452,
-          "p": 15
-        },
-        {
-          "t": 1793383330913,
-          "p": 15
-        },
-        {
-          "t": 1793399115680,
-          "p": 17
-        },
-        {
-          "t": 1793450445412,
-          "p": 16
-        },
-        {
-          "t": 1793540165361,
-          "p": 16
-        },
-        {
-          "t": 1793580466723,
-          "p": 15
-        },
-        {
-          "t": 1793618277035,
-          "p": 15
-        },
-        {
-          "t": 1793655847167,
-          "p": 16
-        },
-        {
-          "t": 1793688868771,
-          "p": 15
-        },
-        {
-          "t": 1793725591054,
-          "p": 15
-        },
-        {
-          "t": 1794887800168,
-          "p": 16
-        },
-        {
-          "t": 1795002625158,
-          "p": 16
-        },
-        {
-          "t": 1796602766371,
-          "p": 15
-        }
-      ]
-    },
-    {
-      "id": "out-dejan-kulusevski",
-      "player": "Dejan Kulusevski",
-      "direction": "out",
-      "directionConfidence": 1,
-      "clubs": [],
-      "probability": 15,
-      "logit": -1.7143,
-      "done": false,
-      "confirmedBy": [],
-      "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
-        "value": 0.05
-      },
-      "cooler": null,
-      "breakdown": {
-        "prior": -1.75,
-        "evidenceSum": 0.0357,
-        "corroboration": 0,
-        "distinctOutlets": 1,
-        "tier1Outlets": 1,
-        "totalArticles": 1,
-        "confirmedFloorApplied": false
-      },
-      "evidence": [
-        {
-          "outlet": "BBC Sport",
-          "tier": 1,
-          "headline": "Tottenham transfer rumours: Dejan Kulusevski, Destiny Udogie",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OenBPclJoTGJ0RXQzWWJwNDBFQjFqNWNEYnFrSlNMYU94V2VURnFnbGdsdWJKSERjaTJOR29TZm5xeE5pRk9NTWdLTTQwckhCQzM5WURmWloxX2JpR2laNm5yZ2syRm84TXZV?oc=5",
-          "publishedAt": "2026-12-03T07:17:57.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.752,
-          "contribution": 0.0357
-        }
-      ],
-      "latestAt": "2026-12-03T07:17:57.000Z",
-      "earliestAt": "2026-12-03T07:17:57.000Z",
-      "heuristicProbability": 15,
-      "llm": {
-        "adjustment": 0,
-        "note": "A BBC transfer-rumours roundup mentions Kulusevski, but provides no specific move details.",
-        "renamedFrom": null,
-        "redirectedFrom": null
-      },
-      "confirmedAt": null,
-      "previousProbability": 26,
-      "change": -11,
-      "isNew": false,
-      "history": [
-        {
-          "t": 1796264947712,
-          "p": 31
-        },
-        {
-          "t": 1796358354489,
-          "p": 26
-        },
-        {
-          "t": 1796396219461,
-          "p": 25
-        },
-        {
-          "t": 1796423562228,
-          "p": 27
-        },
-        {
-          "t": 1796457363267,
-          "p": 26
-        },
-        {
-          "t": 1796493908675,
-          "p": 8
-        },
-        {
-          "t": 1796515817995,
-          "p": 8
-        },
-        {
-          "t": 1796542920536,
-          "p": 8
-        },
-        {
-          "t": 1796579784646,
-          "p": 15
-        },
-        {
-          "t": 1796602766371,
-          "p": 15
-        }
-      ]
-    },
-    {
-      "id": "out-destiny-udogie",
-      "player": "Destiny Udogie",
-      "direction": "out",
-      "directionConfidence": 1,
-      "clubs": [],
-      "probability": 15,
-      "logit": -1.7143,
-      "done": false,
-      "confirmedBy": [],
-      "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
-        "value": 0.05
-      },
-      "cooler": null,
-      "breakdown": {
-        "prior": -1.75,
-        "evidenceSum": 0.0357,
-        "corroboration": 0,
-        "distinctOutlets": 1,
-        "tier1Outlets": 1,
-        "totalArticles": 1,
-        "confirmedFloorApplied": false
-      },
-      "evidence": [
-        {
-          "outlet": "BBC Sport",
-          "tier": 1,
-          "headline": "Tottenham transfer rumours: Dejan Kulusevski, Destiny Udogie",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OenBPclJoTGJ0RXQzWWJwNDBFQjFqNWNEYnFrSlNMYU94V2VURnFnbGdsdWJKSERjaTJOR29TZm5xeE5pRk9NTWdLTTQwckhCQzM5WURmWloxX2JpR2laNm5yZ2syRm84TXZV?oc=5",
-          "publishedAt": "2026-12-03T07:17:57.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.752,
-          "contribution": 0.0357
-        }
-      ],
-      "latestAt": "2026-12-03T07:17:57.000Z",
-      "earliestAt": "2026-12-03T07:17:57.000Z",
-      "heuristicProbability": 15,
-      "llm": {
-        "adjustment": 0,
-        "note": "BBC lists Udogie among current Tottenham transfer rumours, but gives no further detail or indication of likelihood.",
+        "note": "Two reports link Porro with a Tottenham exit, but both come from low-reliability sources.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
@@ -1343,116 +1010,84 @@
       "isNew": false,
       "history": [
         {
-          "t": 1792961704558,
-          "p": 20
-        },
-        {
-          "t": 1793091909506,
-          "p": 15
-        },
-        {
-          "t": 1793114619946,
-          "p": 15
-        },
-        {
-          "t": 1793139564621,
-          "p": 15
-        },
-        {
-          "t": 1793166551903,
-          "p": 15
-        },
-        {
-          "t": 1793192563526,
-          "p": 15
-        },
-        {
-          "t": 1793218774301,
-          "p": 13
-        },
-        {
-          "t": 1793235626623,
-          "p": 15
-        },
-        {
-          "t": 1793298626406,
+          "t": 1794031527300,
           "p": 16
         },
         {
-          "t": 1793322321536,
+          "t": 1794160613318,
+          "p": 15
+        },
+        {
+          "t": 1794175872913,
+          "p": 15
+        },
+        {
+          "t": 1794206628526,
+          "p": 15
+        },
+        {
+          "t": 1794417178576,
           "p": 16
         },
         {
-          "t": 1793354838452,
+          "t": 1794444443831,
+          "p": 19
+        },
+        {
+          "t": 1794482639160,
+          "p": 19
+        },
+        {
+          "t": 1794513572343,
           "p": 16
         },
         {
-          "t": 1793399115680,
-          "p": 15
+          "t": 1794534752480,
+          "p": 16
         },
         {
-          "t": 1793425866650,
-          "p": 15
-        },
-        {
-          "t": 1793474389809,
-          "p": 15
-        },
-        {
-          "t": 1793491823202,
-          "p": 15
-        },
-        {
-          "t": 1793513674869,
-          "p": 15
-        },
-        {
-          "t": 1793562213037,
-          "p": 15
-        },
-        {
-          "t": 1793618277035,
-          "p": 15
+          "t": 1794568010926,
+          "p": 19
         },
         {
           "t": 1794599232946,
-          "p": 17
+          "p": 16
         },
         {
           "t": 1794619688422,
-          "p": 17
+          "p": 19
         },
         {
           "t": 1794652431785,
-          "p": 18
-        },
-        {
-          "t": 1794679857917,
-          "p": 18
-        },
-        {
-          "t": 1794695388142,
           "p": 17
         },
         {
-          "t": 1794724842318,
+          "t": 1794679857917,
+          "p": 17
+        },
+        {
+          "t": 1794695388142,
           "p": 19
+        },
+        {
+          "t": 1794724842318,
+          "p": 20
         },
         {
           "t": 1794759862184,
-          "p": 16
+          "p": 20
         },
         {
           "t": 1794783210288,
-          "p": 16
+          "p": 17
         },
         {
           "t": 1794811123686,
-          "p": 16
+          "p": 17
         },
         {
           "t": 1794857970484,
-          "p": 19
+          "p": 16
         },
         {
           "t": 1794887800168,
@@ -1460,22 +1095,78 @@
         },
         {
           "t": 1794931656271,
-          "p": 15
+          "p": 18
         },
         {
           "t": 1794963549859,
-          "p": 15
+          "p": 18
         },
         {
           "t": 1795002625158,
-          "p": 17
+          "p": 18
+        },
+        {
+          "t": 1795034241982,
+          "p": 18
+        },
+        {
+          "t": 1795055783944,
+          "p": 18
+        },
+        {
+          "t": 1795088824909,
+          "p": 18
+        },
+        {
+          "t": 1795120956734,
+          "p": 15
         },
         {
           "t": 1795141295056,
           "p": 15
         },
         {
-          "t": 1795528241228,
+          "t": 1795175259666,
+          "p": 15
+        },
+        {
+          "t": 1795206429721,
+          "p": 18
+        },
+        {
+          "t": 1795227777123,
+          "p": 19
+        },
+        {
+          "t": 1795259646554,
+          "p": 15
+        },
+        {
+          "t": 1795288918681,
+          "p": 15
+        },
+        {
+          "t": 1795310546424,
+          "p": 15
+        },
+        {
+          "t": 1795347174011,
+          "p": 15
+        },
+        {
+          "t": 1795376729208,
+          "p": 15
+        },
+        {
+          "t": 1795398422218,
+          "p": 15
+        },
+        {
+          "t": 1795438657660,
+          "p": 15
+        },
+        {
+          "t": 1795486534018,
           "p": 15
         },
         {
@@ -1483,174 +1174,44 @@
           "p": 15
         },
         {
+          "t": 1795596194927,
+          "p": 15
+        },
+        {
           "t": 1795634480955,
           "p": 15
         },
         {
-          "t": 1795664186261,
-          "p": 15
-        },
-        {
-          "t": 1796358354489,
-          "p": 15
-        },
-        {
-          "t": 1796396219461,
-          "p": 15
-        },
-        {
-          "t": 1796423562228,
-          "p": 15
-        },
-        {
-          "t": 1796457363267,
-          "p": 15
-        },
-        {
-          "t": 1796493908675,
-          "p": 15
-        },
-        {
-          "t": 1796515817995,
-          "p": 15
-        },
-        {
-          "t": 1796542920536,
-          "p": 17
-        },
-        {
-          "t": 1796579784646,
-          "p": 16
-        },
-        {
-          "t": 1796602766371,
-          "p": 15
-        }
-      ]
-    },
-    {
-      "id": "in-nathan-collins",
-      "player": "Nathan Collins",
-      "direction": "in",
-      "directionConfidence": 0.3,
-      "clubs": [],
-      "probability": 15,
-      "logit": -1.7403,
-      "done": false,
-      "confirmedBy": [],
-      "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
-        "value": 0.05
-      },
-      "cooler": null,
-      "breakdown": {
-        "prior": -1.75,
-        "evidenceSum": 0.0097,
-        "corroboration": 0,
-        "distinctOutlets": 1,
-        "tier1Outlets": 1,
-        "totalArticles": 1,
-        "confirmedFloorApplied": false
-      },
-      "evidence": [
-        {
-          "outlet": "BBC Sport",
-          "tier": 1,
-          "headline": "Tottenham transfer rumours: Nathan Collins",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01R2tmTXZSbEpTYW92azBsTTJ5bnhLMjRpWnZuVEVLZjlqRmdzQ2l5cWFMblpMM3FPcHdJSElxY3ZOSkNYRkMzRmEtdDlHWXN0ckR0UlVxaHJabWtYck5obEV4bWlwd3NRSEMw?oc=5",
-          "publishedAt": "2026-11-16T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.203,
-          "contribution": 0.0097
-        }
-      ],
-      "latestAt": "2026-11-16T08:00:00.000Z",
-      "earliestAt": "2026-11-16T08:00:00.000Z",
-      "heuristicProbability": 15,
-      "llm": {
-        "adjustment": 0,
-        "note": "Collins is listed in a Tottenham transfer-rumours report without further detail on the proposed move.",
-        "renamedFrom": null,
-        "redirectedFrom": null
-      },
-      "confirmedAt": null,
-      "previousProbability": 15,
-      "change": 0,
-      "isNew": false,
-      "history": [
-        {
-          "t": 1794857970484,
-          "p": 15
-        },
-        {
-          "t": 1794931656271,
-          "p": 17
-        },
-        {
-          "t": 1794963549859,
-          "p": 17
-        },
-        {
-          "t": 1795002625158,
-          "p": 17
-        },
-        {
-          "t": 1795034241982,
-          "p": 17
-        },
-        {
-          "t": 1795055783944,
-          "p": 17
-        },
-        {
-          "t": 1795088824909,
-          "p": 17
-        },
-        {
-          "t": 1795120956734,
-          "p": 17
-        },
-        {
-          "t": 1795141295056,
-          "p": 15
-        },
-        {
-          "t": 1795206429721,
-          "p": 15
-        },
-        {
-          "t": 1795259646554,
-          "p": 15
-        },
-        {
           "t": 1795712350252,
-          "p": 15
+          "p": 18
         },
         {
           "t": 1795743961867,
           "p": 15
         },
         {
-          "t": 1795822176537,
+          "t": 1795782846785,
           "p": 15
         },
         {
-          "t": 1795852558938,
-          "p": 15
+          "t": 1795822176537,
+          "p": 18
         },
         {
           "t": 1795909372848,
+          "p": 17
+        },
+        {
+          "t": 1795937752359,
           "p": 15
         },
         {
           "t": 1795974926444,
-          "p": 15
+          "p": 18
         },
         {
           "t": 1795998176060,
-          "p": 15
+          "p": 16
         },
         {
           "t": 1796046670542,
@@ -1661,6 +1222,14 @@
           "p": 15
         },
         {
+          "t": 1796179654867,
+          "p": 17
+        },
+        {
+          "t": 1796264947712,
+          "p": 15
+        },
+        {
           "t": 1796358354489,
           "p": 15
         },
@@ -1677,117 +1246,7 @@
           "p": 15
         },
         {
-          "t": 1796493908675,
-          "p": 15
-        },
-        {
-          "t": 1796515817995,
-          "p": 15
-        },
-        {
-          "t": 1796542920536,
-          "p": 15
-        },
-        {
-          "t": 1796579784646,
-          "p": 15
-        },
-        {
-          "t": 1796602766371,
-          "p": 15
-        }
-      ]
-    },
-    {
-      "id": "in-pavlidis-moore",
-      "player": "Vangelis Pavlidis",
-      "direction": "in",
-      "directionConfidence": 0.3,
-      "clubs": [],
-      "probability": 15,
-      "logit": -1.7378,
-      "done": false,
-      "confirmedBy": [],
-      "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
-        "value": 0.05
-      },
-      "cooler": null,
-      "breakdown": {
-        "prior": -1.75,
-        "evidenceSum": 0.0122,
-        "corroboration": 0,
-        "distinctOutlets": 1,
-        "tier1Outlets": 1,
-        "totalArticles": 1,
-        "confirmedFloorApplied": false
-      },
-      "evidence": [
-        {
-          "outlet": "BBC Sport",
-          "tier": 1,
-          "headline": "Tottenham transfer rumours: Pavlidis, Moore",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcGRxemc3UUgzdFR4b3hPNzh1b0xCdnBaRUxOWldvYTE2b0N1T2ZkUmxtcUJXZ1NZMzZNOWREd08yLVpmTElMd19ZOENnRDRqS25DSDdPbVdJUTFhNFBwUTEySXlFRm56?oc=5",
-          "publishedAt": "2026-11-19T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.256,
-          "contribution": 0.0122
-        }
-      ],
-      "latestAt": "2026-11-19T08:00:00.000Z",
-      "earliestAt": "2026-11-19T08:00:00.000Z",
-      "heuristicProbability": 15,
-      "llm": {
-        "adjustment": 0,
-        "note": "A BBC roundup names Pavlidis and Moore but provides no specific Tottenham transfer detail.",
-        "renamedFrom": "Pavlidis Moore",
-        "redirectedFrom": null
-      },
-      "confirmedAt": null,
-      "previousProbability": 15,
-      "change": 0,
-      "isNew": false,
-      "history": [
-        {
-          "t": 1795141295056,
-          "p": 15
-        },
-        {
-          "t": 1795206429721,
-          "p": 15
-        },
-        {
-          "t": 1795259646554,
-          "p": 15
-        },
-        {
-          "t": 1795712350252,
-          "p": 15
-        },
-        {
-          "t": 1796358354489,
-          "p": 15
-        },
-        {
-          "t": 1796493908675,
-          "p": 15
-        },
-        {
-          "t": 1796515817995,
-          "p": 15
-        },
-        {
-          "t": 1796542920536,
-          "p": 15
-        },
-        {
-          "t": 1796579784646,
-          "p": 15
-        },
-        {
-          "t": 1796602766371,
+          "t": 1796650759816,
           "p": 15
         }
       ]
@@ -1801,7 +1260,7 @@
         "Chelsea"
       ],
       "probability": 14,
-      "logit": -1.6103,
+      "logit": -1.6161,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1812,7 +1271,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.1397,
+        "evidenceSum": 0.1339,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 0,
@@ -1828,8 +1287,8 @@
           "publishedAt": "2026-11-18T08:00:00.000Z",
           "stage": "Advanced talks",
           "cooler": null,
-          "recency": 0.237,
-          "contribution": 0.1397
+          "recency": 0.227,
+          "contribution": 0.1339
         }
       ],
       "latestAt": "2026-11-18T08:00:00.000Z",
@@ -1968,6 +1427,10 @@
         },
         {
           "t": 1796602766371,
+          "p": 14
+        },
+        {
+          "t": 1796650759816,
           "p": 14
         }
       ]
