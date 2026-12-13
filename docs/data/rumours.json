@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-13T05:58:45.063Z",
+  "generatedAt": "2026-12-13T21:47:47.079Z",
   "counts": {
-    "rumours": 6,
-    "incoming": 3,
+    "rumours": 5,
+    "incoming": 2,
     "outgoing": 3,
     "done": 0,
-    "articles": 171,
-    "transferArticles": 86,
+    "articles": 173,
+    "transferArticles": 94,
     "likely": 0
   },
   "model": {
     "type": "heuristic + LLM review",
     "llm": {
       "model": "gpt-5.6-luna",
-      "sent": 3,
-      "reusedFromCache": 7,
+      "sent": 5,
+      "reusedFromCache": 4,
       "deferred": 0,
       "adjusted": 0,
       "discarded": 4
@@ -35,7 +35,7 @@
     {
       "name": "Sky Sports — Tottenham",
       "ok": true,
-      "itemCount": 20
+      "itemCount": 19
     },
     {
       "name": "football.london — Spurs",
@@ -45,17 +45,17 @@
     {
       "name": "Evening Standard — Tottenham",
       "ok": true,
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "name": "Google News — Tottenham transfer",
       "ok": true,
-      "itemCount": 63
+      "itemCount": 64
     },
     {
       "name": "Google News — Spurs transfer news",
       "ok": true,
-      "itemCount": 9
+      "itemCount": 12
     },
     {
       "name": "Google News — Tottenham sign",
@@ -70,12 +70,12 @@
     {
       "name": "Google News — Tottenham medical/agreed",
       "ok": true,
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "name": "Google News — Tottenham loan",
       "ok": true,
-      "itemCount": 8
+      "itemCount": 7
     }
   ],
   "squadHints": [
@@ -92,8 +92,8 @@
         "Crystal Palace",
         "Sunderland"
       ],
-      "probability": 31,
-      "logit": -0.8146,
+      "probability": 26,
+      "logit": -1.0659,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -104,14 +104,25 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.1854,
-        "corroboration": 0.75,
-        "distinctOutlets": 10,
+        "evidenceSum": 0.1841,
+        "corroboration": 0.5,
+        "distinctOutlets": 9,
         "tier1Outlets": 2,
         "totalArticles": 13,
         "confirmedFloorApplied": false
       },
       "evidence": [
+        {
+          "outlet": "BBC Sport",
+          "tier": 1,
+          "headline": "Tottenham transfer rumours: Samu Aghehowa, Richarlison",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUkhZNUozUzl5X3BYR0xUZmNJT2RBbnI4R3dKXzQxSFZHaGE5dHFfWnVyTGgwU2IzVkVkOWswbmNrdVVSWThhekpvaWRSZWlQSUx4LURUMmc0SVVSczQwNFBqQWhsakJR?oc=5",
+          "publishedAt": "2026-12-11T07:03:56.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.818,
+          "contribution": 0.0177
+        },
         {
           "outlet": "The Sun",
           "tier": 3,
@@ -120,8 +131,8 @@
           "publishedAt": "2026-12-10T18:26:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.826,
-          "contribution": 0.0312
+          "recency": 0.785,
+          "contribution": 0.0297
         },
         {
           "outlet": "懂球帝",
@@ -131,8 +142,8 @@
           "publishedAt": "2026-12-05T11:50:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.55,
-          "contribution": 0.0059
+          "recency": 0.523,
+          "contribution": 0.0056
         },
         {
           "outlet": "شبكة تواصل الإخبارية",
@@ -142,8 +153,8 @@
           "publishedAt": "2026-12-04T11:19:04.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.509,
-          "contribution": 0.0048
+          "recency": 0.483,
+          "contribution": 0.0046
         },
         {
           "outlet": "Yahoo",
@@ -153,8 +164,8 @@
           "publishedAt": "2026-12-04T11:15:54.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.509,
-          "contribution": 0.0157
+          "recency": 0.483,
+          "contribution": 0.0126
         },
         {
           "outlet": "Goal.com",
@@ -164,19 +175,8 @@
           "publishedAt": "2026-12-04T08:00:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.503,
-          "contribution": 0.0446
-        },
-        {
-          "outlet": "BBC Sport",
-          "tier": 1,
-          "headline": "Tottenham transfer rumours: Richarlison, Man Utd, Palace, Sunderland",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Qld0a2pabVFTcVh4b2FMajUzMkZiZUlUN2V3SUM3LWtTdEp3cW84YmZ5eHZ2aTQ4SE54NFR4ZElZYXpuUTJDWWliT2hDYW5nRVgwaFJ5ZzFEcG5WT1BnN0lxaFF4clY1?oc=5",
-          "publishedAt": "2026-12-01T08:00:00.000Z",
-          "stage": "Named in a roundup",
-          "cooler": null,
-          "recency": 0.399,
-          "contribution": 0.0073
+          "recency": 0.478,
+          "contribution": 0.0424
         },
         {
           "outlet": "Sky Sports",
@@ -186,8 +186,8 @@
           "publishedAt": "2026-11-30T08:00:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.37,
-          "contribution": 0.0703
+          "recency": 0.352,
+          "contribution": 0.0668
         },
         {
           "outlet": "ESPN",
@@ -197,8 +197,8 @@
           "publishedAt": "2026-11-30T08:00:00.000Z",
           "stage": "Named in a roundup",
           "cooler": null,
-          "recency": 0.37,
-          "contribution": 0.003
+          "recency": 0.352,
+          "contribution": 0.0029
         },
         {
           "outlet": "Evening Standard",
@@ -208,39 +208,24 @@
           "publishedAt": "2026-11-25T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.252,
-          "contribution": 0.0019
-        },
-        {
-          "outlet": "TribalFootball",
-          "tier": 3,
-          "headline": "Tottenham will block fresh Richarlison exit request",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbWpKVjZvUFluUzdVSms1d2VLTTkzTUFqbnRkV1c3TkdlZ0xnWVpoNUdkbjR1bndTTV9YZ2otT09VN2lIelRINUdsZ2tRNDRqaEcwWTgzS3ZEZC1OckVZeEJtSXJsMlp4YkNBSUVXaTBraXYxaVpJNXE0QTVrS0YxR0NlVklEM2JsTGRDQnBmc042MFJuQmJ4SHF4d2E0d2VpS01oTENoa1QySmRBLTVSN25GdWRCQkNRMXhIZVktT1F5ZHZtQld4YnMwSFUtWXdYSmM4eGlNdnBzbmE3NzZtalpidw?oc=5",
-          "publishedAt": "2026-11-21T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.2,
-          "contribution": 0.0007
+          "recency": 0.239,
+          "contribution": 0.0018
         }
       ],
-      "latestAt": "2026-12-10T18:26:00.000Z",
+      "latestAt": "2026-12-11T07:03:56.000Z",
       "earliestAt": "2026-11-20T08:00:00.000Z",
-      "heuristicProbability": 31,
+      "heuristicProbability": 26,
       "llm": {
         "adjustment": 0,
-        "note": "Multiple reports link Richarlison with a January Tottenham exit, including Manchester United and Napoli interest.",
+        "note": "Multiple clubs are linked with a January move, but reports remain at the interest stage.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
       "confirmedAt": null,
       "previousProbability": 28,
-      "change": 3,
+      "change": -2,
       "isNew": false,
       "history": [
-        {
-          "t": 1794695388142,
-          "p": 15
-        },
         {
           "t": 1794857970484,
           "p": 17
@@ -476,6 +461,10 @@
         {
           "t": 1797141525063,
           "p": 31
+        },
+        {
+          "t": 1797198467079,
+          "p": 26
         }
       ]
     },
@@ -485,10 +474,11 @@
       "direction": "out",
       "directionConfidence": 1,
       "clubs": [
-        "Manchester United"
+        "Manchester United",
+        "Everton"
       ],
       "probability": 16,
-      "logit": -1.6944,
+      "logit": -1.6665,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -499,11 +489,11 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0556,
+        "evidenceSum": 0.0835,
         "corroboration": 0,
-        "distinctOutlets": 1,
-        "tier1Outlets": 0,
-        "totalArticles": 1,
+        "distinctOutlets": 3,
+        "tier1Outlets": 1,
+        "totalArticles": 3,
         "confirmedFloorApplied": false
       },
       "evidence": [
@@ -515,16 +505,38 @@
           "publishedAt": "2026-12-10T15:30:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.818,
-          "contribution": 0.0556
+          "recency": 0.778,
+          "contribution": 0.0529
+        },
+        {
+          "outlet": "Yahoo",
+          "tier": 3,
+          "headline": "Destiny Udogie ready to leave Tottenham amid Everton speculation",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnJXamZ4OHFiRC0yMmNhZ2hNbzczOWc0NlVBV2h6TnF2Q3gyaEVHWlN1Q2RMVGVNWkxBY2kyVllacUFxYlhKYWN6VHQ5R0x0MjhUN2ZWc3VoWGx2bnFLa0ZxaF8wZlQ0LXNPYVMtSm5KeGtWMU9ieHJ0cGo1eDB6dTcyS3Q2Tk53TVBhZQ?oc=5",
+          "publishedAt": "2026-12-09T13:00:00.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.714,
+          "contribution": 0.0067
+        },
+        {
+          "outlet": "BBC Sport",
+          "tier": 1,
+          "headline": "Tottenham transfer rumours: Udogie, Lankshear",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSHZKZnlxc1diUnRHbzVXYjNSUzZZbl9fRUlFUVRUWVhoY0dMa1dRUmZibURTV0VNUmtOZ1lTQmZuZU9QemZaMHQ2MHRWV1c1dThsdVpNa0I4UlUwTHQ1RjhQTUlQaWVEMktYMWRNTjR2U0pEWTUyQ0YxNVd3Q0hhQ2JtQVoxTUdSSHgyZVdLQWpUVDNTNlZ1VU1YeXVTOWpmNnRYaWpKdEdqM1NFTEl2Qjd1VWQ4SXB1aDBKR1daQThoOEprNG1xQk82X190cTA1dWRybzcyc1hadVdsSzFNeDRn?oc=5",
+          "publishedAt": "2026-12-09T08:28:18.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.704,
+          "contribution": 0.0239
         }
       ],
       "latestAt": "2026-12-10T15:30:00.000Z",
-      "earliestAt": "2026-12-10T15:30:00.000Z",
+      "earliestAt": "2026-12-09T08:28:18.000Z",
       "heuristicProbability": 16,
       "llm": {
         "adjustment": 0,
-        "note": "Tottenham's January decision is being discussed amid reported Manchester United interest in Udogie.",
+        "note": "Udogie is linked with a possible departure, though Tottenham’s January decision remains unclear.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
@@ -533,10 +545,6 @@
       "change": 0,
       "isNew": false,
       "history": [
-        {
-          "t": 1793298626406,
-          "p": 16
-        },
         {
           "t": 1793322321536,
           "p": 16
@@ -720,6 +728,10 @@
         {
           "t": 1797141525063,
           "p": 16
+        },
+        {
+          "t": 1797198467079,
+          "p": 16
         }
       ]
     },
@@ -729,38 +741,38 @@
       "direction": "out",
       "directionConfidence": 1,
       "clubs": [
-        "Rangers"
+        "Bayern Munich"
       ],
       "probability": 15,
-      "logit": -1.7055,
+      "logit": -1.7124,
       "done": false,
       "confirmedBy": [],
       "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
-        "value": 0.05
+        "id": "interest",
+        "label": "Interest / link",
+        "value": 0.2
       },
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0445,
+        "evidenceSum": 0.0376,
         "corroboration": 0,
-        "distinctOutlets": 3,
+        "distinctOutlets": 2,
         "tier1Outlets": 0,
-        "totalArticles": 3,
+        "totalArticles": 2,
         "confirmedFloorApplied": false
       },
       "evidence": [
         {
-          "outlet": "Evening Standard",
-          "tier": 2,
-          "headline": "‘Magician’ Mikey Moore earning rave reviews on loan at Koln from Tottenham",
-          "url": "https://www.standard.co.uk/sport/football/magician-mikey-moore-koln-loan-b1308789.html",
-          "publishedAt": "2026-12-12T18:51:59.000Z",
-          "stage": "Mentioned only",
+          "outlet": "Spurs Web",
+          "tier": 4,
+          "headline": "Bayern Munich eye Mikey Moore transfer as Tottenham’s stance emerges",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMENmNnljYUNJazB6MkdWRVU5Q2RnNXBwSUdtSk8xeDZvRUVOd2dxWDkxN0lSTWNnVXlOZVlMLV9JMnVhNkNxdXhfa2ZXUGl5UFJSaVZPck9tRy1VZTgzMjJKWFZEUGNMODlvaFljVVFMUXBKSkRxTGpOUHkxOEhOejIyQ3BZYzlxOGlSRGJENnppZVV3LW40QVpjUmZHUlA3VklUWnd6ZFo?oc=5",
+          "publishedAt": "2026-12-13T19:00:00.000Z",
+          "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.965,
-          "contribution": 0.0299
+          "recency": 0.991,
+          "contribution": 0.0317
         },
         {
           "outlet": "LiveScore",
@@ -770,33 +782,22 @@
           "publishedAt": "2026-11-26T09:24:08.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.273,
-          "contribution": 0.0049
-        },
-        {
-          "outlet": "Yahoo Sports",
-          "tier": 3,
-          "headline": "Tottenham consider January loan recall for Mikey Moore amid Rangers return talk",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM2VsVXhNSnJicnd6SjBDY2xhcXF2eXpteG9ybjZCTmtDYjFGVVgzX1FHbnZZNVhKa1hnSFRERXZuMUExOVozYWk5LUItNVVsejZaT1liaW9kNGd6T2M1Y3pYSmJPWm5UWUVqUk01QW1aTWF2LU9rWEpqcW9JNmh6OUVhTXlVc2hwZXlYNGFGRmw?oc=5",
-          "publishedAt": "2026-11-13T08:00:00.000Z",
-          "stage": "Interest / link",
-          "cooler": null,
-          "recency": 0.2,
-          "contribution": 0.0097
+          "recency": 0.259,
+          "contribution": 0.0059
         }
       ],
-      "latestAt": "2026-12-12T18:51:59.000Z",
-      "earliestAt": "2026-11-13T08:00:00.000Z",
+      "latestAt": "2026-12-13T19:00:00.000Z",
+      "earliestAt": "2026-11-26T09:24:08.000Z",
       "heuristicProbability": 15,
       "llm": {
         "adjustment": 0,
-        "note": "Moore is on loan at Köln, with talks and a possible January recall reported.",
+        "note": "Bayern and Köln are linked with Moore, but no firm transfer agreement is reported.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
       "confirmedAt": null,
-      "previousProbability": 17,
-      "change": -2,
+      "previousProbability": 16,
+      "change": -1,
       "isNew": false,
       "history": [
         {
@@ -1002,6 +1003,10 @@
         {
           "t": 1797141525063,
           "p": 15
+        },
+        {
+          "t": 1797198467079,
+          "p": 15
         }
       ]
     },
@@ -1012,7 +1017,7 @@
       "directionConfidence": 0.3,
       "clubs": [],
       "probability": 15,
-      "logit": -1.7371,
+      "logit": -1.7377,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1023,7 +1028,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0129,
+        "evidenceSum": 0.0123,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 1,
@@ -1039,8 +1044,8 @@
           "publishedAt": "2026-11-26T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.272,
-          "contribution": 0.0129
+          "recency": 0.258,
+          "contribution": 0.0123
         }
       ],
       "latestAt": "2026-11-26T08:00:00.000Z",
@@ -1127,6 +1132,10 @@
         },
         {
           "t": 1797141525063,
+          "p": 15
+        },
+        {
+          "t": 1797198467079,
           "p": 15
         }
       ]
@@ -1348,90 +1357,10 @@
         {
           "t": 1797141525063,
           "p": 13
-        }
-      ]
-    },
-    {
-      "id": "in-bruno-fernandes",
-      "player": "Bruno Fernandes",
-      "direction": "in",
-      "directionConfidence": 0.3,
-      "clubs": [
-        "Manchester United"
-      ],
-      "probability": 7,
-      "logit": -1.7438,
-      "done": false,
-      "confirmedBy": [],
-      "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
-        "value": 0.05
-      },
-      "cooler": null,
-      "breakdown": {
-        "prior": -1.75,
-        "evidenceSum": 0.0062,
-        "corroboration": 0,
-        "distinctOutlets": 1,
-        "tier1Outlets": 0,
-        "totalArticles": 1,
-        "confirmedFloorApplied": false
-      },
-      "evidence": [
-        {
-          "outlet": "Goal.com",
-          "tier": 2,
-          "headline": "Man Utd captain Bruno Fernandes shares fresh details on failed Tottenham transfer and Mauricio Pochettino talks",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOG85dy1tdFpMVXh4X1NPXzRaY1o3LVB0dnVwZU44ajRWS1RYQmlOZzdWTTNDUk4tSjdqOFNKa2JTcWlCc2ZNOHJnTmZDQmxsdzBwLW5nMDg4bkpJUVpweGxXa3dRNGlZdVZrUm5WN24wa2RyMjI4UTVmN3JfNE9DY0dyQjVFRTFQMVNyU2Rjak1pa1I5XzdHRUtpUEpEZVdTUmxMMVVsZjJ6VG1mWkJtRg?oc=5",
-          "publishedAt": "2026-11-22T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.2,
-          "contribution": 0.0062
-        }
-      ],
-      "latestAt": "2026-11-22T08:00:00.000Z",
-      "earliestAt": "2026-11-22T08:00:00.000Z",
-      "heuristicProbability": 15,
-      "llm": {
-        "adjustment": -8,
-        "note": "The report concerns a failed Tottenham transfer, making a current move unlikely.",
-        "renamedFrom": null,
-        "redirectedFrom": null
-      },
-      "confirmedAt": null,
-      "previousProbability": 15,
-      "change": -8,
-      "isNew": false,
-      "history": [
-        {
-          "t": 1795438657660,
-          "p": 15
         },
         {
-          "t": 1795486534018,
-          "p": 15
-        },
-        {
-          "t": 1795528241228,
-          "p": 15
-        },
-        {
-          "t": 1795564540794,
-          "p": 15
-        },
-        {
-          "t": 1795596194927,
-          "p": 15
-        },
-        {
-          "t": 1797087137041,
-          "p": 7
-        },
-        {
-          "t": 1797141525063,
-          "p": 7
+          "t": 1797198467079,
+          "p": 13
         }
       ]
     }
