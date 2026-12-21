@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-21T00:26:57.973Z",
+  "generatedAt": "2026-12-21T10:44:24.913Z",
   "counts": {
-    "rumours": 15,
+    "rumours": 14,
     "incoming": 6,
-    "outgoing": 9,
+    "outgoing": 8,
     "done": 0,
-    "articles": 274,
-    "transferArticles": 161,
+    "articles": 277,
+    "transferArticles": 168,
     "likely": 0
   },
   "model": {
     "type": "heuristic + LLM review",
     "llm": {
       "model": "gpt-5.6-luna",
-      "sent": 6,
-      "reusedFromCache": 18,
+      "sent": 4,
+      "reusedFromCache": 20,
       "deferred": 0,
-      "adjusted": 3,
-      "discarded": 9
+      "adjusted": 1,
+      "discarded": 10
     }
   },
   "sources": [
@@ -45,22 +45,22 @@
     {
       "name": "Evening Standard — Tottenham",
       "ok": true,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "name": "Google News — Tottenham transfer",
       "ok": true,
-      "itemCount": 103
+      "itemCount": 102
     },
     {
       "name": "Google News — Spurs transfer news",
       "ok": true,
-      "itemCount": 29
+      "itemCount": 30
     },
     {
       "name": "Google News — Tottenham sign",
       "ok": true,
-      "itemCount": 44
+      "itemCount": 47
     },
     {
       "name": "Google News — Tottenham exit",
@@ -75,7 +75,7 @@
     {
       "name": "Google News — Tottenham loan",
       "ok": true,
-      "itemCount": 8
+      "itemCount": 7
     }
   ],
   "squadHints": [],
@@ -87,17 +87,17 @@
       "directionConfidence": 1,
       "clubs": [
         "Manchester United",
-        "Everton",
-        "Crystal Palace"
+        "Crystal Palace",
+        "Sunderland"
       ],
-      "probability": 38,
-      "logit": -0.7759,
+      "probability": 55,
+      "logit": -0.1872,
       "done": false,
       "confirmedBy": [],
       "stage": {
-        "id": "interest",
-        "label": "Interest / link",
-        "value": 0.2
+        "id": "imminent",
+        "label": "Imminent",
+        "value": 1.9
       },
       "cooler": {
         "id": "cooling",
@@ -106,14 +106,58 @@
       },
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.2241,
+        "evidenceSum": 0.8128,
         "corroboration": 0.75,
         "distinctOutlets": 13,
         "tier1Outlets": 2,
-        "totalArticles": 23,
+        "totalArticles": 27,
         "confirmedFloorApplied": false
       },
       "evidence": [
+        {
+          "outlet": "GiveMeSport",
+          "tier": 3,
+          "headline": "Tottenham Reach Richarlison Transfer Agreement",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BTzhIYnE0OWpSbERkSWp0SlROMWRuOGlXdm04elZNS24yMkxMRXVYZ3BNaEZfN1VCNDJHQnd0dlprby15NHYwUXFUakhjeUNJc3F4Um1rOHlqNVUwYVpCelJ3MkZfNGJpQWVkWWRUdFE1cEtVeV9sQjZtb3k2U2c?oc=5",
+          "publishedAt": "2026-12-21T10:39:02.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 1,
+          "contribution": 0.004
+        },
+        {
+          "outlet": "Yahoo Sports",
+          "tier": 3,
+          "headline": "🚨 BREAKING: Trabzonspor 'reach agreement' with Spurs to sign Richarlison",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVRaQWo5c25iS2lIb0lDbFhha3lLLTRURE5lQ2dRY0FhN0xaT1Zmd2QyemxCYTMwR1FYR3QtVldkd09UdUgzSjg1RzdqQnVHSkJLRUxWcUt5cERVQUpadktlX2Q2VHVzWkZlZktMOVowYnFNNmliZW40c0xBZ0ZRcXhsbDB6NTByWHdjNFQ3ajVPZl9KVDB3Yk12cWZPajg?oc=5",
+          "publishedAt": "2026-12-21T10:21:00.000Z",
+          "stage": "Imminent",
+          "cooler": null,
+          "recency": 0.999,
+          "contribution": 0.6452
+        },
+        {
+          "outlet": "football.london",
+          "tier": 2,
+          "headline": "Tottenham 'strike agreement' for Richarlison transfer exit as £10m deal gets green light",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHZqSWpwU2F4S2hRZUtPVS1VZGVXSFpZUnJXRTI4ZjJTVVJGdHF0SlM0bVpNRVBzSm83M29zbnRiVGtxUjJfWVVKbC1BVld5YVZxSkRZLUh4Qjc3c3llZF9GeTZfMEc0cVRCcW8xZmdDX0NnVzN3Q0NkR09kcHhIV25ONlpna1UzN190NGFQTXV5MHVEOHZBUUV6bzBNOHBBcUdfNXdPaVh4YkRPQXdqZV9NMnNGaUNmNnlRYXJna9IBxAFBVV95cUxQa3JQTF9tTjR1bThoRUQ4VzBwdm9ORmZRQ3FkZlJVNXZxdGRpS2JPMWpzZHotel9DdDFrNFZyMVFmNTdFRV9LS25TVnFueVdrMHZiZHVxa3I1QjN6SjBRV3czaWhQcnlNek5LeFZUcHI2TFE5TkZlM08wVDFydGx3YnM5UEg4YkNqMWp5anp5V2hBOWlJQV82QmdvSmlMOHotQjhpZHhqYmtseDdiLXpHWm1TbG1NRW96OGFQOGE3eC1mY3Zk?oc=5",
+          "publishedAt": "2026-12-21T10:10:57.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.998,
+          "contribution": 0.0103
+        },
+        {
+          "outlet": "Sky Sports",
+          "tier": 1,
+          "headline": "Spurs latest: Trabzonspor agree £10m Richarlison fee",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "publishedAt": "2026-12-21T09:00:00.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.994,
+          "contribution": 0.0182
+        },
         {
           "outlet": "Sports Mole",
           "tier": 3,
@@ -122,8 +166,8 @@
           "publishedAt": "2026-12-20T12:01:03.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.961,
-          "contribution": 0.0363
+          "recency": 0.93,
+          "contribution": 0.0287
         },
         {
           "outlet": "talkSPORT",
@@ -133,8 +177,8 @@
           "publishedAt": "2026-12-19T16:11:48.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.902,
-          "contribution": 0.1118
+          "recency": 0.872,
+          "contribution": 0.0773
         },
         {
           "outlet": "Football365",
@@ -144,8 +188,8 @@
           "publishedAt": "2026-12-19T13:42:07.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.894,
-          "contribution": 0.004
+          "recency": 0.865,
+          "contribution": 0.0032
         },
         {
           "outlet": "TEAMtalk",
@@ -155,8 +199,8 @@
           "publishedAt": "2026-12-19T12:54:50.000Z",
           "stage": "Advanced talks",
           "cooler": "Cooling",
-          "recency": 0.892,
-          "contribution": -0.0455
+          "recency": 0.863,
+          "contribution": -0.044
         },
         {
           "outlet": "Evening Standard",
@@ -166,8 +210,8 @@
           "publishedAt": "2026-12-17T11:41:39.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.762,
-          "contribution": 0.0675
+          "recency": 0.737,
+          "contribution": 0.0508
         },
         {
           "outlet": "The Sun",
@@ -177,19 +221,8 @@
           "publishedAt": "2026-12-10T08:00:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.439,
-          "contribution": 0.0115
-        },
-        {
-          "outlet": "Yahoo Sports",
-          "tier": 3,
-          "headline": "Richarlison drops MAJOR Tottenham exit hint on social media as Manchester United links intensify",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTAzS2pTMkVfWlp2RUs0SWcwMDBiWjZ4andCamVpUGpYcXdjNDBvTzZNSTBmR3hZX08wXzdrQlp2MExFNnRoRGFXQ2FkTmVKR1RXX3dISVd0S0hDUmV6OEF5ZXJCTFpyNy13OFpNbDY3N0JzUy1CcGpCNXRlYTZrTFBlQmtBMmRxaFd4SGhiNTNrdkpwSGFpQkJn?oc=5",
-          "publishedAt": "2026-12-04T08:00:00.000Z",
-          "stage": "Interest / link",
-          "cooler": null,
-          "recency": 0.277,
-          "contribution": 0.0055
+          "recency": 0.425,
+          "contribution": 0.0085
         },
         {
           "outlet": "Goal.com",
@@ -199,19 +232,8 @@
           "publishedAt": "2026-12-02T08:00:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.237,
-          "contribution": 0.0098
-        },
-        {
-          "outlet": "懂球帝",
-          "tier": 4,
-          "headline": "Richarlison likes Man Utd transfer post as agent pushes Tottenham exit",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByeDF1cFp0Y1pqNm5MVXZ4NG9SaW45djZ3d2FmVkxXdml6OS1vQmktbng3NHRWTGExQjRZYkxSTXNBZ1R0WVNTekJPLU13NlU?oc=5",
-          "publishedAt": "2026-12-01T09:49:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.221,
-          "contribution": 0.0003
+          "recency": 0.229,
+          "contribution": 0.0075
         },
         {
           "outlet": "BBC Sport",
@@ -221,30 +243,8 @@
           "publishedAt": "2026-12-01T08:00:00.000Z",
           "stage": "Named in a roundup",
           "cooler": null,
-          "recency": 0.22,
-          "contribution": 0.0025
-        },
-        {
-          "outlet": "football.london",
-          "tier": 2,
-          "headline": "Richarlison drops subtle Man Utd transfer hint with Tottenham facing triple January decision",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVndIZGtwa19KdG1adWI5NzhsQVhRSW1MMnphSkF6UnlZM1U0Vk5fU2RMaWwtUkE5QkxJOTBaWjFjX1N1dmlLZVA0VnVNM25Bel9HdXVLZ0w3S2ZwbmZoTGkzVUFwRFRRQUJidVF4bExmMDU1Y2pESFBrTGphc1Fhb3YtaW1ib19NYUMzb2dVX3B1MVE0cHppeGxOSmtoMjZ3MEhqRTNnTdIBrAFBVV95cUxQbzQ5TTJZakN6OWp4bzBuTmlVMmNQSXE3dnlmZjFyd3VTbjRvRERUZUlvMkhRTDIwQ2YtdXlaM1ZoMXRlOW9meThXSTZRVFZHYWI3cC1fT1k3ZzN1Ujd2bTZjdmN0R0pvbGd2bGd0Q1lMTXphVW9WalAtVkpmNEhkSm5iWGtuMkdpV0dkRWxlejBQdmxhcFRqNTFxT2JEamZkOF9YLW5rbkZzbkVm?oc=5",
-          "publishedAt": "2026-12-01T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.22,
-          "contribution": 0.0015
-        },
-        {
-          "outlet": "Sky Sports",
-          "tier": 1,
-          "headline": "Richarlison transfer news: Crystal Palace and Sunderland eye January move for Spurs striker",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV01FSGM0ZlRkekNlT0JZMUdYcEZQdmxzMG9LemN5c1ZSWHVTdFVNSDJrZTh0LWtGTUpNVXlUa1pfc05fVUVYaldYb3dGaXdiZnc5YXNUcmhPbzIySVB4TVYzT3ZIazZFblpmRExjbEpyOWtfVG9aOFNzTWRZdnFXUzVITWhtenE5enNCaEJOcWpqdzJ1MS10bklvZ2hKWjVfQVhDTXUySzZoenNaNFYzd0w4SG5UX21HNG9EN3FMNWdfQlVDY18xdmhWYTdhbEcwMXJUVE1LNHJSTjRuYllTWDFKYUlaYUxYZHc?oc=5",
-          "publishedAt": "2026-11-30T08:00:00.000Z",
-          "stage": "Interest / link",
-          "cooler": null,
-          "recency": 0.203,
-          "contribution": 0.0176
+          "recency": 0.212,
+          "contribution": 0.002
         },
         {
           "outlet": "Football Insider",
@@ -254,28 +254,24 @@
           "publishedAt": "2026-11-30T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.203,
-          "contribution": 0.0013
+          "recency": 0.2,
+          "contribution": 0.0011
         }
       ],
-      "latestAt": "2026-12-20T12:01:03.000Z",
+      "latestAt": "2026-12-21T10:39:02.000Z",
       "earliestAt": "2026-11-23T08:00:00.000Z",
-      "heuristicProbability": 32,
+      "heuristicProbability": 45,
       "llm": {
-        "adjustment": 6,
-        "note": "Multiple reports describe renewed interest and advanced discussions over a January Tottenham exit.",
+        "adjustment": 10,
+        "note": "Multiple outlets report Tottenham agreeing a £10m Trabzonspor fee, making his departure highly advanced.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
       "confirmedAt": null,
-      "previousProbability": 31,
-      "change": 7,
+      "previousProbability": 33,
+      "change": 22,
       "isNew": false,
       "history": [
-        {
-          "t": 1795486534018,
-          "p": 8
-        },
         {
           "t": 1795528241228,
           "p": 16
@@ -511,6 +507,10 @@
         {
           "t": 1797812817973,
           "p": 38
+        },
+        {
+          "t": 1797849864913,
+          "p": 55
         }
       ]
     },
@@ -525,7 +525,7 @@
         "Manchester City"
       ],
       "probability": 33,
-      "logit": -1.7237,
+      "logit": -1.7246,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -536,7 +536,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0263,
+        "evidenceSum": 0.0254,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 0,
@@ -552,8 +552,8 @@
           "publishedAt": "2026-12-18T20:42:13.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.847,
-          "contribution": 0.0263
+          "recency": 0.819,
+          "contribution": 0.0254
         }
       ],
       "latestAt": "2026-12-18T20:42:13.000Z",
@@ -641,6 +641,10 @@
         {
           "t": 1797812817973,
           "p": 33
+        },
+        {
+          "t": 1797849864913,
+          "p": 33
         }
       ]
     },
@@ -653,7 +657,7 @@
         "Boca Juniors"
       ],
       "probability": 18,
-      "logit": -1.6549,
+      "logit": -1.6579,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -664,7 +668,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0951,
+        "evidenceSum": 0.0921,
         "corroboration": 0,
         "distinctOutlets": 3,
         "tier1Outlets": 0,
@@ -680,8 +684,8 @@
           "publishedAt": "2026-12-20T10:49:01.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.957,
-          "contribution": 0.0651
+          "recency": 0.926,
+          "contribution": 0.063
         },
         {
           "outlet": "Football Insider",
@@ -691,8 +695,8 @@
           "publishedAt": "2026-12-20T08:35:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.95,
-          "contribution": 0.021
+          "recency": 0.919,
+          "contribution": 0.0204
         },
         {
           "outlet": "Sports Mole",
@@ -702,8 +706,8 @@
           "publishedAt": "2026-12-20T08:21:40.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.95,
-          "contribution": 0.009
+          "recency": 0.919,
+          "contribution": 0.0087
         }
       ],
       "latestAt": "2026-12-20T10:49:01.000Z",
@@ -751,6 +755,10 @@
         {
           "t": 1797812817973,
           "p": 18
+        },
+        {
+          "t": 1797849864913,
+          "p": 18
         }
       ]
     },
@@ -761,7 +769,7 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 17,
-      "logit": -1.6649,
+      "logit": -1.6677,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -772,7 +780,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0851,
+        "evidenceSum": 0.0823,
         "corroboration": 0,
         "distinctOutlets": 3,
         "tier1Outlets": 0,
@@ -788,8 +796,8 @@
           "publishedAt": "2026-12-19T14:59:50.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.898,
-          "contribution": 0.0085
+          "recency": 0.869,
+          "contribution": 0.0082
         },
         {
           "outlet": "TEAMtalk",
@@ -799,8 +807,8 @@
           "publishedAt": "2026-12-19T13:50:12.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.895,
-          "contribution": 0.0609
+          "recency": 0.866,
+          "contribution": 0.0589
         },
         {
           "outlet": "Goal.com",
@@ -810,8 +818,8 @@
           "publishedAt": "2026-12-16T13:30:01.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.709,
-          "contribution": 0.0157
+          "recency": 0.686,
+          "contribution": 0.0152
         }
       ],
       "latestAt": "2026-12-19T14:59:50.000Z",
@@ -824,8 +832,8 @@
         "redirectedFrom": null
       },
       "confirmedAt": null,
-      "previousProbability": 15,
-      "change": 2,
+      "previousProbability": 17,
+      "change": 0,
       "isNew": false,
       "history": [
         {
@@ -895,6 +903,10 @@
         {
           "t": 1797812817973,
           "p": 17
+        },
+        {
+          "t": 1797849864913,
+          "p": 17
         }
       ]
     },
@@ -907,7 +919,7 @@
         "Manchester United"
       ],
       "probability": 17,
-      "logit": -1.7079,
+      "logit": -1.7092,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -918,7 +930,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0421,
+        "evidenceSum": 0.0408,
         "corroboration": 0,
         "distinctOutlets": 3,
         "tier1Outlets": 1,
@@ -934,8 +946,8 @@
           "publishedAt": "2026-12-20T07:15:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.946,
-          "contribution": 0.0293
+          "recency": 0.916,
+          "contribution": 0.0284
         },
         {
           "outlet": "Football365",
@@ -945,8 +957,8 @@
           "publishedAt": "2026-12-10T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.439,
-          "contribution": 0.0041
+          "recency": 0.425,
+          "contribution": 0.004
         },
         {
           "outlet": "BBC Sport",
@@ -956,8 +968,8 @@
           "publishedAt": "2026-12-03T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.256,
-          "contribution": 0.0087
+          "recency": 0.248,
+          "contribution": 0.0084
         }
       ],
       "latestAt": "2026-12-20T07:15:00.000Z",
@@ -1181,6 +1193,10 @@
         {
           "t": 1797812817973,
           "p": 17
+        },
+        {
+          "t": 1797849864913,
+          "p": 17
         }
       ]
     },
@@ -1191,7 +1207,7 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 17,
-      "logit": -1.7258,
+      "logit": -1.7266,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1202,7 +1218,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0242,
+        "evidenceSum": 0.0234,
         "corroboration": 0,
         "distinctOutlets": 3,
         "tier1Outlets": 0,
@@ -1218,8 +1234,8 @@
           "publishedAt": "2026-12-14T11:14:54.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.604,
-          "contribution": 0.0187
+          "recency": 0.584,
+          "contribution": 0.0181
         },
         {
           "outlet": "Football365",
@@ -1229,8 +1245,8 @@
           "publishedAt": "2026-12-03T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.256,
-          "contribution": 0.0031
+          "recency": 0.248,
+          "contribution": 0.003
         },
         {
           "outlet": "TEAMtalk",
@@ -1240,8 +1256,8 @@
           "publishedAt": "2026-12-03T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.256,
-          "contribution": 0.0024
+          "recency": 0.248,
+          "contribution": 0.0023
         }
       ],
       "latestAt": "2026-12-14T11:14:54.000Z",
@@ -1258,10 +1274,6 @@
       "change": 2,
       "isNew": false,
       "history": [
-        {
-          "t": 1794887800168,
-          "p": 15
-        },
         {
           "t": 1794931656271,
           "p": 18
@@ -1497,110 +1509,9 @@
         {
           "t": 1797812817973,
           "p": 17
-        }
-      ]
-    },
-    {
-      "id": "in-omar-marmoush",
-      "player": "Omar Marmoush",
-      "direction": "in",
-      "directionConfidence": 1,
-      "clubs": [],
-      "probability": 17,
-      "logit": -1.7121,
-      "done": false,
-      "confirmedBy": [],
-      "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
-        "value": 0.05
-      },
-      "cooler": null,
-      "breakdown": {
-        "prior": -1.75,
-        "evidenceSum": 0.0379,
-        "corroboration": 0,
-        "distinctOutlets": 2,
-        "tier1Outlets": 0,
-        "totalArticles": 2,
-        "confirmedFloorApplied": false
-      },
-      "evidence": [
-        {
-          "outlet": "Goal.com",
-          "tier": 2,
-          "headline": "One condition will decide Omar Marmoush's permanent move to Tottenham",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNTdMaHZodmpfYUlyU3g3TnRZaFBmbnZvNmpPZE5aNWJUei1wUnpqbC1IMDI3VEp6RnhSYlBzX2lMdkpwWkU2cmh0TWJfQUg4aVRuYUxJdVFvREdmTE1DSF9QOHd2YnZnRTNYeGJOOHZKbXhGTVJVNnM4enU1X2pyMG80MzVfQzNxX19nZThuRkQzazFMUlVndnlrVmNKUFdGSWpwRVdFb2F3RVRzaE5CLThsblFncnFwSlE?oc=5",
-          "publishedAt": "2026-12-19T12:14:54.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.89,
-          "contribution": 0.0276
         },
         {
-          "outlet": "Yahoo Sports",
-          "tier": 3,
-          "headline": "Why Tottenham are almost guaranteed to sign struggling Omar Marmoush permanently",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmVZb01SbmU3YnkyTGRwYy1POWFlaXEyRzJjeWFLR1RpaGFGWHdqYTQ1Tzhpc3MwZTRNTGpwOC1xWVNVOFpoZldLd1h6T0pIZU5aRFZCUEtoMHJkemp1LXhNRDNMMC1xcHFEWmJLZXpXVFZBT1gwYkNuY3NYdzBhZ1FvRi0yNTFrQ1RHLTY1aDZOelE4aGFN?oc=5",
-          "publishedAt": "2026-12-18T22:30:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.852,
-          "contribution": 0.0103
-        }
-      ],
-      "latestAt": "2026-12-19T12:14:54.000Z",
-      "earliestAt": "2026-12-18T22:30:00.000Z",
-      "heuristicProbability": 15,
-      "llm": {
-        "adjustment": 2,
-        "note": "Reports claim Tottenham could make Marmoush’s move permanent, conditional on an unspecified factor.",
-        "renamedFrom": null,
-        "redirectedFrom": null
-      },
-      "confirmedAt": null,
-      "previousProbability": 22,
-      "change": -5,
-      "isNew": false,
-      "history": [
-        {
-          "t": 1797554512310,
-          "p": 20
-        },
-        {
-          "t": 1797587075153,
-          "p": 19
-        },
-        {
-          "t": 1797615847092,
-          "p": 29
-        },
-        {
-          "t": 1797631518010,
-          "p": 24
-        },
-        {
-          "t": 1797657691740,
-          "p": 21
-        },
-        {
-          "t": 1797682872262,
-          "p": 22
-        },
-        {
-          "t": 1797707284903,
-          "p": 21
-        },
-        {
-          "t": 1797724472448,
-          "p": 15
-        },
-        {
-          "t": 1797743470916,
-          "p": 18
-        },
-        {
-          "t": 1797812817973,
+          "t": 1797849864913,
           "p": 17
         }
       ]
@@ -1612,7 +1523,7 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 15,
-      "logit": -1.7129,
+      "logit": -1.7138,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1623,7 +1534,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0371,
+        "evidenceSum": 0.0362,
         "corroboration": 0,
         "distinctOutlets": 4,
         "tier1Outlets": 0,
@@ -1639,8 +1550,8 @@
           "publishedAt": "2026-12-20T20:30:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.987,
-          "contribution": 0.0056
+          "recency": 0.955,
+          "contribution": 0.0055
         },
         {
           "outlet": "football.london",
@@ -1650,8 +1561,8 @@
           "publishedAt": "2026-12-18T22:37:28.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.852,
-          "contribution": 0.0264
+          "recency": 0.825,
+          "contribution": 0.0256
         },
         {
           "outlet": "LiveScore",
@@ -1686,14 +1597,10 @@
         "redirectedFrom": null
       },
       "confirmedAt": null,
-      "previousProbability": 18,
-      "change": -3,
+      "previousProbability": 15,
+      "change": 0,
       "isNew": false,
       "history": [
-        {
-          "t": 1794887800168,
-          "p": 15
-        },
         {
           "t": 1794931656271,
           "p": 15
@@ -1929,6 +1836,10 @@
         {
           "t": 1797812817973,
           "p": 15
+        },
+        {
+          "t": 1797849864913,
+          "p": 15
         }
       ]
     },
@@ -1941,7 +1852,7 @@
         "Liverpool"
       ],
       "probability": 15,
-      "logit": -1.706,
+      "logit": -1.7074,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1952,7 +1863,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.044,
+        "evidenceSum": 0.0426,
         "corroboration": 0,
         "distinctOutlets": 3,
         "tier1Outlets": 0,
@@ -1968,8 +1879,8 @@
           "publishedAt": "2026-12-20T11:15:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.959,
-          "contribution": 0.0116
+          "recency": 0.927,
+          "contribution": 0.0113
         },
         {
           "outlet": "football.london",
@@ -1979,8 +1890,8 @@
           "publishedAt": "2026-12-19T19:43:14.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.912,
-          "contribution": 0.0283
+          "recency": 0.882,
+          "contribution": 0.0274
         },
         {
           "outlet": "AOL.co.uk",
@@ -1990,8 +1901,8 @@
           "publishedAt": "2026-12-19T19:38:15.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.912,
-          "contribution": 0.0041
+          "recency": 0.882,
+          "contribution": 0.0039
         }
       ],
       "latestAt": "2026-12-20T11:15:00.000Z",
@@ -2043,6 +1954,10 @@
         {
           "t": 1797812817973,
           "p": 15
+        },
+        {
+          "t": 1797849864913,
+          "p": 15
         }
       ]
     },
@@ -2053,7 +1968,7 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 15,
-      "logit": -1.7328,
+      "logit": -1.7334,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -2064,7 +1979,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0172,
+        "evidenceSum": 0.0166,
         "corroboration": 0,
         "distinctOutlets": 3,
         "tier1Outlets": 1,
@@ -2080,8 +1995,8 @@
           "publishedAt": "2026-12-09T18:18:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.42,
-          "contribution": 0.0019
+          "recency": 0.407,
+          "contribution": 0.0018
         },
         {
           "outlet": "BBC Sport",
@@ -2091,8 +2006,8 @@
           "publishedAt": "2026-12-03T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.256,
-          "contribution": 0.0122
+          "recency": 0.248,
+          "contribution": 0.0118
         },
         {
           "outlet": "TEAMtalk",
@@ -2102,8 +2017,8 @@
           "publishedAt": "2026-12-03T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.256,
-          "contribution": 0.0031
+          "recency": 0.248,
+          "contribution": 0.003
         }
       ],
       "latestAt": "2026-12-09T18:18:00.000Z",
@@ -2219,6 +2134,10 @@
         {
           "t": 1797812817973,
           "p": 15
+        },
+        {
+          "t": 1797849864913,
+          "p": 15
         }
       ]
     },
@@ -2229,7 +2148,7 @@
       "directionConfidence": 0.3,
       "clubs": [],
       "probability": 15,
-      "logit": -1.7141,
+      "logit": -1.7153,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -2240,7 +2159,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0359,
+        "evidenceSum": 0.0347,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 1,
@@ -2256,8 +2175,8 @@
           "publishedAt": "2026-12-17T08:52:37.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.755,
-          "contribution": 0.0359
+          "recency": 0.73,
+          "contribution": 0.0347
         }
       ],
       "latestAt": "2026-12-17T08:52:37.000Z",
@@ -2328,6 +2247,10 @@
         },
         {
           "t": 1797812817973,
+          "p": 15
+        },
+        {
+          "t": 1797849864913,
           "p": 15
         }
       ]
@@ -2539,17 +2462,21 @@
         {
           "t": 1797812817973,
           "p": 15
+        },
+        {
+          "t": 1797849864913,
+          "p": 15
         }
       ]
     },
     {
-      "id": "in-mykhailo-mudryk",
-      "player": "Mykhailo Mudryk",
-      "direction": "out",
-      "directionConfidence": 0.3,
+      "id": "in-andy-robertson",
+      "player": "Andy Robertson",
+      "direction": "in",
+      "directionConfidence": 1,
       "clubs": [],
       "probability": 15,
-      "logit": -1.7236,
+      "logit": -1.7428,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -2560,7 +2487,93 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0264,
+        "evidenceSum": 0.0072,
+        "corroboration": 0,
+        "distinctOutlets": 1,
+        "tier1Outlets": 0,
+        "totalArticles": 1,
+        "confirmedFloorApplied": false
+      },
+      "evidence": [
+        {
+          "outlet": "Football Insider",
+          "tier": 2,
+          "headline": "Andy Robertson is secretly proving to be an astute Tottenham signing, the data proves why",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXVia3VXdmxtNENZcjBUTGtEWTFtUWphM1QzMnZvbFBMZGhNamVndUhPb3ZGUFBwbGlxX1lRLTRfZUt4TVU2ZHNtaU53VGdBUE1KSXJZdnk1c0RkSk9TMk8zdWdOazJtNE94R3pCbFpCUk9XUEhNTWowNS1HTk5xNWZDQkl5OGF0U2owUFRab19uaFV2MTRTb0xQMlBKOTBJZkJBSzZrVktGdkFGT29wZ3AxQi0wSkdrN1JkYVhjM2ZRUVJYN2pVMTc3eFJwUWdQZ0YzM0s3VWc?oc=5",
+          "publishedAt": "2026-12-02T10:00:00.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.231,
+          "contribution": 0.0072
+        }
+      ],
+      "latestAt": "2026-12-02T10:00:00.000Z",
+      "earliestAt": "2026-12-02T10:00:00.000Z",
+      "heuristicProbability": 15,
+      "llm": {
+        "adjustment": 0,
+        "note": "The headline describes Robertson as an established Tottenham signing, indicating a completed arrival.",
+        "renamedFrom": null,
+        "redirectedFrom": null
+      },
+      "confirmedAt": null,
+      "previousProbability": 16,
+      "change": -1,
+      "isNew": false,
+      "history": [
+        {
+          "t": 1796264947712,
+          "p": 15
+        },
+        {
+          "t": 1796579784646,
+          "p": 16
+        },
+        {
+          "t": 1796602766371,
+          "p": 16
+        },
+        {
+          "t": 1796650759816,
+          "p": 16
+        },
+        {
+          "t": 1796703983376,
+          "p": 16
+        },
+        {
+          "t": 1796755135062,
+          "p": 16
+        },
+        {
+          "t": 1796795531866,
+          "p": 16
+        },
+        {
+          "t": 1797849864913,
+          "p": 15
+        }
+      ]
+    },
+    {
+      "id": "in-mykhailo-mudryk",
+      "player": "Mykhailo Mudryk",
+      "direction": "out",
+      "directionConfidence": 0.3,
+      "clubs": [],
+      "probability": 15,
+      "logit": -1.7244,
+      "done": false,
+      "confirmedBy": [],
+      "stage": {
+        "id": "mention",
+        "label": "Mentioned only",
+        "value": 0.05
+      },
+      "cooler": null,
+      "breakdown": {
+        "prior": -1.75,
+        "evidenceSum": 0.0256,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 0,
@@ -2576,8 +2589,8 @@
           "publishedAt": "2026-12-18T22:37:28.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.852,
-          "contribution": 0.0264
+          "recency": 0.825,
+          "contribution": 0.0256
         }
       ],
       "latestAt": "2026-12-18T22:37:28.000Z",
@@ -2825,177 +2838,10 @@
         {
           "t": 1797812817973,
           "p": 15
-        }
-      ]
-    },
-    {
-      "id": "out-dominic-solanke",
-      "player": "Dominic Solanke",
-      "direction": "out",
-      "directionConfidence": 1,
-      "clubs": [
-        "Manchester United"
-      ],
-      "probability": 12,
-      "logit": -1.3641,
-      "done": false,
-      "confirmedBy": [],
-      "stage": {
-        "id": "advanced",
-        "label": "Advanced talks",
-        "value": 0.95
-      },
-      "cooler": null,
-      "breakdown": {
-        "prior": -1.75,
-        "evidenceSum": 0.3859,
-        "corroboration": 0,
-        "distinctOutlets": 6,
-        "tier1Outlets": 0,
-        "totalArticles": 7,
-        "confirmedFloorApplied": false
-      },
-      "evidence": [
-        {
-          "outlet": "football.london",
-          "tier": 2,
-          "headline": "Johan Lange's nightmare Tottenham transfer problem as De Zerbi faces Solanke issue",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3FDdVFuRTFsMFRQeTNXR015emdUMkJQNzBQSUVMYnY5N1l5LWhRQnBCVnpRUmtLWEhxTzJxZjV6aDlrTDh0MXJ0Yy11TTl4YjM5Vlk3Z3VFcnVtT2lQRVhhWnMydGlrRlZTblRtWnFEcE5kbWduZkY0T2ZvVGZWejV3bmtsUVE0UGljQ0hXaGxXaElOYmdSclEyVDhhbHptN3FV?oc=5",
-          "publishedAt": "2026-12-20T15:14:19.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.971,
-          "contribution": 0.0167
         },
         {
-          "outlet": "Football365",
-          "tier": 3,
-          "headline": "Tottenham recommended Man Utd target as perfect Dominic Solanke replacement over two alternatives",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmdvOTFsenVtQ2hYTlhBbjBlUjNJckdYVlZhS0tiYWdkQm1jVURLaWpvUDNXZW9sREJSM0FfRExwZjVhQTc3U1hyQXdhay05UzA5bWxaUTYwekZkbWVBQktkeXJKMm1LMVl1aTUtOXF2V0lReUh3ckZjNnd3MzZQVVNCU05YckNWNW5uajMxd01pQmRnYU9zUUlZUXMybHhDMENuVEd6OUsydnpIWTZUV3AzQlg?oc=5",
-          "publishedAt": "2026-12-20T13:12:18.000Z",
-          "stage": "Interest / link",
-          "cooler": null,
-          "recency": 0.965,
-          "contribution": 0.0469
-        },
-        {
-          "outlet": "GiveMeSport",
-          "tier": 3,
-          "headline": "Tottenham Step Up Talks to Sign £200,000-a-Week Solanke Upgrade",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUU9hWnVHdWZWazREMlJBZVBfNWxKYUNFdTQ0bXk5ZWt4Ynk5RGVmd2FYYWlSajBWSUh1WFZ2VkhFeFJhWEQzTnRsMDRfSTRGWUxMUXdXRGpwbW8ydzA4ZUxTdzBsakMwSm8wV3huQTY1Y3AyOXZSdERsaUx2YmVBdHB3V29LX2lGMF85S1J4SQ?oc=5",
-          "publishedAt": "2026-12-20T11:23:32.000Z",
-          "stage": "Advanced talks",
-          "cooler": null,
-          "recency": 0.959,
-          "contribution": 0.3097
-        },
-        {
-          "outlet": "TEAMtalk",
-          "tier": 3,
-          "headline": "Tottenham accelerate move for 149-goal striker with shock exit clause after Solanke fluffs his lines AGAIN",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRjJVQUI1LTg2alk2Rjhlcl9ya05qV0NLWEUtYmM4LW1nYnBDNEszVDFaNENWSW1KQ3Q3d0hUR0lPbU85akszajB0eDBJNk9pYkJNV0JNdlV0NzJTaXdZeXRadGNBNnFwVjlLd004UEJ1U3owWEtjUDVFTjctME5tUW4xLUphdEJ5UmNnYWNrcjM2bEdvLWFaVXg2OFpUb1N1djV0OE5HU3RuRjRwYm5WMUhTNVJkQUc4dFdadnNKdG9YSzNac3h3bWJtTFJQUG5hcFVGMVdVaENEZw?oc=5",
-          "publishedAt": "2026-12-20T07:59:27.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.949,
-          "contribution": 0.0073
-        },
-        {
-          "outlet": "Sports Mole",
-          "tier": 3,
-          "headline": "Spurs transfer news: New Dominic Solanke 'plan' made by Roberto De Zerbi",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUVFacFJZVC00YlgwMVF6YXBMcVVoNXpENThBbG5kXzJzeFFLNlItdXRkbVJVWkNLZjQtOTBfRTF2dmNDQm9VRXQzeDFGWkhqN3lKNVNtalgwSW85YWZhYXJYV0lrQUo5T2Fwek14TXFVNkczZjhDRm9QblFvYTliODJFSzBhWU9EbU0taHNsSXk1dFRNYzJIOFhycC1KbTBPMlpZa2RZQ1NWRVVjU2RrbExnalVsXy1wMURRYWFBeERNbmJNbEY5Ng?oc=5",
-          "publishedAt": "2026-12-07T16:41:25.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.358,
-          "contribution": 0.002
-        },
-        {
-          "outlet": "Football Insider",
-          "tier": 2,
-          "headline": "Sources: Tottenham work on new striker signing, Dominic Solanke plan revealed",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ29GSWM4bXY4S1RlZlYybE1nbXpJamc4VEl5VkpWb3BlcVZlUjdGOFJsdHF0bE5RRXFFcmFyQUFwZ0RqU3VWVHV6M2E0T2hnd0lVb2tLeUdMTzctVGVrckhHTmhEU3JST3gwNzlzdm9HU1VqUXd6R0NQSU15TGQwbjFWR0YtMDBsQXlhUHNXZF9NdEZ1dUwwQ0gweHFoRmtkNmpKNlBrQUxaanozN1JaN19kVDB5TkxTX2RVTWJhOWw1azhPaEVJ?oc=5",
-          "publishedAt": "2026-12-04T08:00:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.277,
-          "contribution": 0.0033
-        }
-      ],
-      "latestAt": "2026-12-20T15:14:19.000Z",
-      "earliestAt": "2026-12-04T08:00:00.000Z",
-      "heuristicProbability": 20,
-      "llm": {
-        "adjustment": -8,
-        "note": "Reports discuss a possible replacement and Tottenham’s plans, but provide limited evidence of Solanke transfer negotiations.",
-        "renamedFrom": null,
-        "redirectedFrom": null
-      },
-      "confirmedAt": null,
-      "previousProbability": 15,
-      "change": -3,
-      "isNew": false,
-      "history": [
-        {
-          "t": 1794887800168,
-          "p": 16
-        },
-        {
-          "t": 1795002625158,
-          "p": 16
-        },
-        {
-          "t": 1796602766371,
+          "t": 1797849864913,
           "p": 15
-        },
-        {
-          "t": 1797336112092,
-          "p": 15
-        },
-        {
-          "t": 1797466364647,
-          "p": 15
-        },
-        {
-          "t": 1797487259042,
-          "p": 15
-        },
-        {
-          "t": 1797513418648,
-          "p": 16
-        },
-        {
-          "t": 1797554512310,
-          "p": 15
-        },
-        {
-          "t": 1797587075153,
-          "p": 15
-        },
-        {
-          "t": 1797615847092,
-          "p": 15
-        },
-        {
-          "t": 1797631518010,
-          "p": 15
-        },
-        {
-          "t": 1797657691740,
-          "p": 15
-        },
-        {
-          "t": 1797682872262,
-          "p": 15
-        },
-        {
-          "t": 1797794525279,
-          "p": 12
-        },
-        {
-          "t": 1797812817973,
-          "p": 12
         }
       ]
     },
@@ -3006,7 +2852,7 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 12,
-      "logit": -1.7157,
+      "logit": -1.7168,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -3017,7 +2863,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0343,
+        "evidenceSum": 0.0332,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 0,
@@ -3033,8 +2879,8 @@
           "publishedAt": "2026-12-04T08:00:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.277,
-          "contribution": 0.0343
+          "recency": 0.268,
+          "contribution": 0.0332
         }
       ],
       "latestAt": "2026-12-04T08:00:00.000Z",
@@ -3097,6 +2943,10 @@
         },
         {
           "t": 1797812817973,
+          "p": 12
+        },
+        {
+          "t": 1797849864913,
           "p": 12
         }
       ]
