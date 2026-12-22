@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-22T15:19:06.805Z",
+  "generatedAt": "2026-12-22T19:23:50.225Z",
   "counts": {
-    "rumours": 10,
-    "incoming": 4,
+    "rumours": 11,
+    "incoming": 5,
     "outgoing": 6,
     "done": 1,
-    "articles": 304,
-    "transferArticles": 204,
+    "articles": 322,
+    "transferArticles": 215,
     "likely": 1
   },
   "model": {
     "type": "heuristic + LLM review",
     "llm": {
       "model": "gpt-5.6-luna",
-      "sent": 10,
-      "reusedFromCache": 12,
+      "sent": 7,
+      "reusedFromCache": 15,
       "deferred": 0,
-      "adjusted": 1,
-      "discarded": 11
+      "adjusted": 2,
+      "discarded": 10
     }
   },
   "sources": [
@@ -45,27 +45,27 @@
     {
       "name": "Evening Standard — Tottenham",
       "ok": true,
-      "itemCount": 6
+      "itemCount": 8
     },
     {
       "name": "Google News — Tottenham transfer",
       "ok": true,
-      "itemCount": 99
+      "itemCount": 103
     },
     {
       "name": "Google News — Spurs transfer news",
       "ok": true,
-      "itemCount": 40
+      "itemCount": 39
     },
     {
       "name": "Google News — Tottenham sign",
       "ok": true,
-      "itemCount": 45
+      "itemCount": 52
     },
     {
       "name": "Google News — Tottenham exit",
       "ok": true,
-      "itemCount": 58
+      "itemCount": 57
     },
     {
       "name": "Google News — Tottenham medical/agreed",
@@ -74,9 +74,8 @@
     },
     {
       "name": "Google News — Tottenham loan",
-      "ok": false,
-      "itemCount": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "itemCount": 7
     }
   ],
   "squadHints": [
@@ -91,15 +90,15 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 98,
-      "logit": 1.6418,
+      "logit": -0.0401,
       "done": true,
       "confirmedBy": [
         {
-          "outlet": "The New York Times",
-          "tier": 1,
+          "outlet": "Yahoo",
+          "tier": 3,
           "headline": "Tottenham complete signing of Scotland forward Lauren Davidson",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcUNqMU43Z3ZpT2tsR1NLWTJBSkVsZWdtb0dKQ3BlZnV0QTRYZW8wamFVek1JeC02MjFUTklJSmM1eTh1NUJwNlRLRXFWVDAwbnctWThEYjNuWklPR2d4X3lNQXFVT3YtQnVGc0hudVktZUJ5OXlYcWlvVnpkRjJzbVFIeTlreldFdUlaOFdJMFBPaS1DSmJuOEV3?oc=5",
-          "publishedAt": "2026-12-22T14:00:05.000Z"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGhnZ01zckFHcVI0eDAxYTI1eXpfT19GbGpNQ3VsRmdYZHZaNzVTbHU5Ri1zQ2tXeUpFR0RNOEszZUFKVFZma3ZNTy1Tc3RENDQwLXdDVXRjZnVlUXBSR1dHS0FjcENIaEl1YzJBZTJmXzlmY3hDelJ1OHVIX19DVW1zbzJFeEJzeF9Lc3JWZmx4eXl4R3c?oc=5",
+          "publishedAt": "2026-12-22T14:16:06.000Z"
         },
         {
           "outlet": "Cartilage Free Captain",
@@ -107,6 +106,13 @@
           "headline": "DONE DEAL: Tottenham Women confirm signing of Lauren Davidson",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaC05N29XQ19tNjZtUzl1RnhoY1ZPbG1XWTdBbzRweW1rLXo5MFN6cU9tWE9vaVA0dnBIVkQtSW9PZDJVYkg5c1pzT1AyMVRDNDZQYlNJWFMxVno1SHAwY0RIWDRnZ01Gdi1ETnFwMWxsNW52VXVEOWtjZl9vN2E4MGQ0SDBDMHo2dk1Tb1U4cWpPeVNhb3JtR1JEcDJmNlcxcXhPLWV0Z0lFTE5GODNNTVhVeTltekk0SnUyd1hSTkNxRndYbnItVE5vZ01hRWRLLVM5WXc1Ulg?oc=5",
           "publishedAt": "2026-12-22T14:23:57.000Z"
+        },
+        {
+          "outlet": "懂球帝",
+          "tier": 4,
+          "headline": "Tottenham Women confirm signing of Scotland international Lauren Davidson from Brann",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jQ3dhRW44N2JMM1p5OWJFSHlZQ1ptTm9HSHU3SXBzR2JMMkpMQjBQV29aWDFLUFNkT0kyeFdiWFR1aURRLS1XOV9Xby1aQWhETUhVVVlUYw?oc=5",
+          "publishedAt": "2026-12-22T14:15:00.000Z"
         }
       ],
       "stage": {
@@ -117,11 +123,11 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 3.3918,
+        "evidenceSum": 1.7099,
         "corroboration": 0,
-        "distinctOutlets": 2,
-        "tier1Outlets": 1,
-        "totalArticles": 2,
+        "distinctOutlets": 3,
+        "tier1Outlets": 0,
+        "totalArticles": 3,
         "confirmedFloorApplied": true
       },
       "evidence": [
@@ -133,27 +139,38 @@
           "publishedAt": "2026-12-22T14:23:57.000Z",
           "stage": "Done / confirmed",
           "cooler": null,
-          "recency": 0.997,
-          "contribution": 0.3646
+          "recency": 0.984,
+          "contribution": 0.3599
         },
         {
-          "outlet": "The New York Times",
-          "tier": 1,
+          "outlet": "Yahoo",
+          "tier": 3,
           "headline": "Tottenham complete signing of Scotland forward Lauren Davidson",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcUNqMU43Z3ZpT2tsR1NLWTJBSkVsZWdtb0dKQ3BlZnV0QTRYZW8wamFVek1JeC02MjFUTklJSmM1eTh1NUJwNlRLRXFWVDAwbnctWThEYjNuWklPR2d4X3lNQXFVT3YtQnVGc0hudVktZUJ5OXlYcWlvVnpkRjJzbVFIeTlreldFdUlaOFdJMFBPaS1DSmJuOEV3?oc=5",
-          "publishedAt": "2026-12-22T14:00:05.000Z",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGhnZ01zckFHcVI0eDAxYTI1eXpfT19GbGpNQ3VsRmdYZHZaNzVTbHU5Ri1zQ2tXeUpFR0RNOEszZUFKVFZma3ZNTy1Tc3RENDQwLXdDVXRjZnVlUXBSR1dHS0FjcENIaEl1YzJBZTJmXzlmY3hDelJ1OHVIX19DVW1zbzJFeEJzeF9Lc3JWZmx4eXl4R3c?oc=5",
+          "publishedAt": "2026-12-22T14:16:06.000Z",
           "stage": "Done / confirmed",
           "cooler": null,
-          "recency": 0.996,
-          "contribution": 3.0272
+          "recency": 0.984,
+          "contribution": 1.0702
+        },
+        {
+          "outlet": "懂球帝",
+          "tier": 4,
+          "headline": "Tottenham Women confirm signing of Scotland international Lauren Davidson from Brann",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jQ3dhRW44N2JMM1p5OWJFSHlZQ1ptTm9HSHU3SXBzR2JMMkpMQjBQV29aWDFLUFNkT0kyeFdiWFR1aURRLS1XOV9Xby1aQWhETUhVVVlUYw?oc=5",
+          "publishedAt": "2026-12-22T14:15:00.000Z",
+          "stage": "Done / confirmed",
+          "cooler": null,
+          "recency": 0.984,
+          "contribution": 0.2798
         }
       ],
       "latestAt": "2026-12-22T14:23:57.000Z",
-      "earliestAt": "2026-12-22T14:00:05.000Z",
+      "earliestAt": "2026-12-22T14:15:00.000Z",
       "heuristicProbability": 98,
       "llm": {
         "adjustment": 0,
-        "note": "Tottenham Women have confirmed Davidson’s signing.",
+        "note": "Tottenham Women have confirmed Davidson’s signing from Brann.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
@@ -209,6 +226,10 @@
         {
           "t": 1797952746805,
           "p": 98
+        },
+        {
+          "t": 1797967430225,
+          "p": 98
         }
       ]
     },
@@ -222,8 +243,8 @@
         "Liverpool",
         "Crystal Palace"
       ],
-      "probability": 95,
-      "logit": 2.9457,
+      "probability": 93,
+      "logit": 2.5137,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -238,14 +259,47 @@
       },
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 3.9457,
+        "evidenceSum": 3.5137,
         "corroboration": 0.75,
-        "distinctOutlets": 37,
-        "tier1Outlets": 7,
-        "totalArticles": 65,
+        "distinctOutlets": 38,
+        "tier1Outlets": 8,
+        "totalArticles": 68,
         "confirmedFloorApplied": false
       },
       "evidence": [
+        {
+          "outlet": "football.london",
+          "tier": 2,
+          "headline": "Roberto De Zerbi offers Richarlison update and clarifies Spurs' transfer plan",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1JqN2tueFNBRHZCZERyc1EyaVZic3JSei1yWFMxek96VVQ1RGpsSVVmMW9vZ1JWZ2pLZjgtSFlXRC15QU0yUlhNaUFhNlFieUlWME5tVFRsYkRwSG4zOGJlaFVHaU9FWVh1dThDREhseVVZZUVfMWcxellvRjJya2dfQnRHM0tLaVNFX0JWUEY3dlJTYTNPX283dGI5VWQ3SFlVem5iMjRoU196?oc=5",
+          "publishedAt": "2026-12-22T19:22:06.000Z",
+          "stage": "Mentioned only",
+          "cooler": "Cooling",
+          "recency": 1,
+          "contribution": -0.6509
+        },
+        {
+          "outlet": "Tu Futbolero",
+          "tier": 4,
+          "headline": "Richarlison agrees verbally to Trabzonspor move as Spurs negotiate",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSjJackFSWjBhZ2oxVTRoalRDVXpYU0dKX05MYm00dExMdFRHMk8wMmUwT2JVS1l6UHdjc1JxdkNuaWt2LV80cDVDbHZ2aHV1ZzdMWlYtemdKTHhDaHNkZEpEekVsOVBZaGRITF9EZWkycHFBdTJtY0I1OERVM1NxQUFDV3JMZVd2RjBESnNQSGl6MXpnZmk4TG1TZzUtckxE?oc=5",
+          "publishedAt": "2026-12-22T17:26:20.000Z",
+          "stage": "Advanced talks",
+          "cooler": null,
+          "recency": 0.994,
+          "contribution": 0.0444
+        },
+        {
+          "outlet": "The Eagle Online",
+          "tier": 4,
+          "headline": "Richarlison set for Tottenham exit as Trabzonspor agree €12m deal |",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZG5UVTktem5uMmZUd2l6ZHlTN3JTZzhPRFZnRFMxRUJaeVdjcWk0bWN6SE12TXh6a0VyTlZ5cXJfNnhWakdNbzdzU2JJRkQ5a084VG5zaUhRdmhybk5SLWk3Wnk0YVdVYzJSakQ4NjlET2tmOVVkTmZjdG9sMlRhbGVIMFNnRG1hY3c5eWVoVm5ja3NyM0dmX3dMcHg?oc=5",
+          "publishedAt": "2026-12-22T16:57:03.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.992,
+          "contribution": 0.0007
+        },
         {
           "outlet": "Dave.Sport",
           "tier": 4,
@@ -254,8 +308,8 @@
           "publishedAt": "2026-12-22T13:45:24.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.995,
-          "contribution": 0.0008
+          "recency": 0.982,
+          "contribution": 0.0007
         },
         {
           "outlet": "BBC Sport",
@@ -265,8 +319,8 @@
           "publishedAt": "2026-12-22T13:27:14.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.994,
-          "contribution": 0.0103
+          "recency": 0.981,
+          "contribution": 0.0093
         },
         {
           "outlet": "GiveMeSport",
@@ -276,19 +330,8 @@
           "publishedAt": "2026-12-22T13:07:35.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.993,
-          "contribution": 0.0021
-        },
-        {
-          "outlet": "Sky Sports",
-          "tier": 1,
-          "headline": "Spurs latest: Richarlison agrees to join Trabzonspor",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "publishedAt": "2026-12-22T12:36:00.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.991,
-          "contribution": 0.0094
+          "recency": 0.98,
+          "contribution": 0.0019
         },
         {
           "outlet": "ESPN",
@@ -298,8 +341,8 @@
           "publishedAt": "2026-12-22T12:32:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.991,
-          "contribution": 0.0044
+          "recency": 0.978,
+          "contribution": 0.0039
         },
         {
           "outlet": "Sportscape Magazine",
@@ -309,8 +352,8 @@
           "publishedAt": "2026-12-22T11:45:21.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.989,
-          "contribution": 0.0008
+          "recency": 0.976,
+          "contribution": 0.0007
         },
         {
           "outlet": "cwibc.co.id",
@@ -320,8 +363,8 @@
           "publishedAt": "2026-12-22T09:31:57.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.982,
-          "contribution": 0.0048
+          "recency": 0.969,
+          "contribution": 0.0042
         },
         {
           "outlet": "Modern Ghana",
@@ -331,8 +374,8 @@
           "publishedAt": "2026-12-22T05:19:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.968,
-          "contribution": 0.0007
+          "recency": 0.956,
+          "contribution": 0.0006
         },
         {
           "outlet": "The Guardian",
@@ -342,8 +385,8 @@
           "publishedAt": "2026-12-22T02:30:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.96,
-          "contribution": 0.0084
+          "recency": 0.947,
+          "contribution": 0.0083
         },
         {
           "outlet": "조선일보",
@@ -353,8 +396,8 @@
           "publishedAt": "2026-12-22T02:12:55.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.959,
-          "contribution": 0.0007
+          "recency": 0.946,
+          "contribution": 0.0006
         },
         {
           "outlet": "3News",
@@ -364,8 +407,8 @@
           "publishedAt": "2026-12-21T23:43:47.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.951,
-          "contribution": 0.0007
+          "recency": 0.939,
+          "contribution": 0.0006
         },
         {
           "outlet": "Nacionale",
@@ -375,8 +418,19 @@
           "publishedAt": "2026-12-21T20:32:41.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.942,
+          "recency": 0.929,
           "contribution": 0.0006
+        },
+        {
+          "outlet": "Yahoo Sports",
+          "tier": 3,
+          "headline": "Trabzonspor agree deal with Tottenham Hotspur to sign Richarlison",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnZSUjdZeDNPa1Z6ZE96bXRHRTFYYWxMS2tVNW9VTFRJcnRfbnE3cTRKV2I2SVJ1YVRkLUdNOVFMUTlVam1nU0VKRDh2dmEwbjA0SWs4WXB5YVM0d0dlU0duWGhNd0NHaWlKTlpwNXhBdHk2b21oNGpNNnVYUEtBNWhBekoyZFV4OFJLRXRFbG9mREJIT3pRV19wNTI?oc=5",
+          "publishedAt": "2026-12-21T19:02:00.000Z",
+          "stage": "Imminent",
+          "cooler": null,
+          "recency": 0.925,
+          "contribution": 0.2716
         },
         {
           "outlet": "Goal.com",
@@ -386,8 +440,8 @@
           "publishedAt": "2026-12-21T17:28:26.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.932,
-          "contribution": 0.0385
+          "recency": 0.92,
+          "contribution": 0.03
         },
         {
           "outlet": "Transfermarkt",
@@ -397,8 +451,8 @@
           "publishedAt": "2026-12-21T14:46:44.000Z",
           "stage": "Imminent",
           "cooler": null,
-          "recency": 0.924,
-          "contribution": 0.2714
+          "recency": 0.912,
+          "contribution": 0.2267
         },
         {
           "outlet": "LiveScore",
@@ -408,19 +462,19 @@
           "publishedAt": "2026-12-21T14:15:58.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.923,
-          "contribution": 0.0006
+          "recency": 0.911,
+          "contribution": 0.0005
         },
         {
-          "outlet": "The Irish News",
-          "tier": 4,
+          "outlet": "Belfast Telegraph",
+          "tier": 1,
           "headline": "Tottenham agree to sell Richarlison to Trabzonspor for £10m",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQemdfc19RNzRHRXFCTXE0MXQzQmJ6REdqSGJLNF83R1U1bHVKWUdoN2tzeXoySzBoaGFWTnhHb0ZvVFR6LV9UemVuUjJTUGZWZDZmWFgwZk5MbVJCVGd1MThad012ajNMQzdsajVyM0YwQ05heGdYUHdEQzZ2Y1A3NnBUNjh0N2ZnZkdpMHUwQ1Z5MnQ4OGhKdDdiSzdtc19YcDhjcDJ5SmQtZVNwb2lrMlVDVTRPaWNDMmkwd3dmZFR3Ums?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS25KM0lGekR1a01YMlMxY0JxLVAyOXdzbEV6Y0tGTGIybFFBd1dQLWYxSEF2bkpkdnRBMzQ4NGNfU3ZTTm80aWlTbGg5VTVZSEROSVY5eV9lM1lSSzhMZTh0T3U4UmtPM0tkUU5nOWhwVm12b3gxWUZMdjk1MTZfRVN5Wl9oMnBZd0F4OUw2TjF3Ti1VdTBYeWtaVE5aaFBMcG1SV20tVHRVYlk2b0ptY2R1OExlWnBYTzBzTGZoZzhQVnBqeE1qZXFWc0V0Qzk4dEtlQUhSMA?oc=5",
           "publishedAt": "2026-12-21T14:14:55.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.923,
-          "contribution": 0.0006
+          "recency": 0.911,
+          "contribution": 0.0075
         },
         {
           "outlet": "talkSPORT",
@@ -430,8 +484,8 @@
           "publishedAt": "2026-12-21T14:07:10.000Z",
           "stage": "Imminent",
           "cooler": null,
-          "recency": 0.922,
-          "contribution": 0.6036
+          "recency": 0.91,
+          "contribution": 0.5958
         },
         {
           "outlet": "CaughtOffside",
@@ -441,8 +495,8 @@
           "publishedAt": "2026-12-21T14:00:07.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.922,
-          "contribution": 0.0018
+          "recency": 0.91,
+          "contribution": 0.0017
         },
         {
           "outlet": "Türkiye Today",
@@ -452,8 +506,8 @@
           "publishedAt": "2026-12-21T13:29:22.000Z",
           "stage": "Imminent",
           "cooler": null,
-          "recency": 0.92,
-          "contribution": 0.1076
+          "recency": 0.908,
+          "contribution": 0.0921
         },
         {
           "outlet": "Citi Sports Online",
@@ -463,8 +517,8 @@
           "publishedAt": "2026-12-21T13:25:36.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.92,
-          "contribution": 0.0006
+          "recency": 0.908,
+          "contribution": 0.0005
         },
         {
           "outlet": "صوت الإمارات",
@@ -474,7 +528,7 @@
           "publishedAt": "2026-12-21T13:23:01.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.92,
+          "recency": 0.908,
           "contribution": 0.0005
         },
         {
@@ -485,8 +539,19 @@
           "publishedAt": "2026-12-21T13:13:00.000Z",
           "stage": "Imminent",
           "cooler": null,
-          "recency": 0.92,
-          "contribution": 1.66
+          "recency": 0.908,
+          "contribution": 1.6384
+        },
+        {
+          "outlet": "TEAMtalk",
+          "tier": 3,
+          "headline": "Tottenham initiate contact to sign €45m Bundesliga striker after securing Richarlison exit - report",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYWVPZXF1ZFRNbHpfN2h2bUoxRTBjLThvU1JWXzlwSDJRX2wzamNoWGE3ZDJxcHowZjlBQ185VzVIQlk2TlVnbUFNaGtTeVRjVzZEd3M0cE1oYzBWMUIwUjJvZzlZQ0s4NFJMTEpmTmFBREpQZVJJZlNhVzNsMThOeUFuOVRsNVQwNkpNX013aXVOckFNM1hHTVhScVN3VEpWb2VVWmhubW52V2ZxNHRCUFdjM0NVYWtiMVBv?oc=5",
+          "publishedAt": "2026-12-21T13:05:44.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.907,
+          "contribution": 0.0016
         },
         {
           "outlet": "Cartilage Free Captain",
@@ -496,7 +561,7 @@
           "publishedAt": "2026-12-21T12:45:10.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.918,
+          "recency": 0.906,
           "contribution": 0.0005
         },
         {
@@ -507,19 +572,8 @@
           "publishedAt": "2026-12-21T12:00:02.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.916,
-          "contribution": 0.0075
-        },
-        {
-          "outlet": "football.london",
-          "tier": 2,
-          "headline": "Tottenham 'strike agreement' for Richarlison transfer exit as £10m deal gets green light",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHZqSWpwU2F4S2hRZUtPVS1VZGVXSFpZUnJXRTI4ZjJTVVJGdHF0SlM0bVpNRVBzSm83M29zbnRiVGtxUjJfWVVKbC1BVld5YVZxSkRZLUh4Qjc3c3llZF9GeTZfMEc0cVRCcW8xZmdDX0NnVzN3Q0NkR09kcHhIV25ONlpna1UzN190NGFQTXV5MHVEOHZBUUV6bzBNOHBBcUdfNXdPaVh4YkRPQXdqZV9NMnNGaUNmNnlRYXJna9IBxAFBVV95cUxQa3JQTF9tTjR1bThoRUQ4VzBwdm9ORmZRQ3FkZlJVNXZxdGRpS2JPMWpzZHotel9DdDFrNFZyMVFmNTdFRV9LS25TVnFueVdrMHZiZHVxa3I1QjN6SjBRV3czaWhQcnlNek5LeFZUcHI2TFE5TkZlM08wVDFydGx3YnM5UEg4YkNqMWp5anp5V2hBOWlJQV82QmdvSmlMOHotQjhpZHhqYmtseDdiLXpHWm1TbG1NRW96OGFQOGE3eC1mY3Zk?oc=5",
-          "publishedAt": "2026-12-21T11:47:39.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.915,
-          "contribution": 0.0038
+          "recency": 0.904,
+          "contribution": 0.0069
         },
         {
           "outlet": "Independent Newspaper Nigeria",
@@ -529,8 +583,8 @@
           "publishedAt": "2026-12-21T11:10:09.000Z",
           "stage": "Imminent",
           "cooler": null,
-          "recency": 0.914,
-          "contribution": 1.1779
+          "recency": 0.902,
+          "contribution": 1.1626
         },
         {
           "outlet": "The Mirror",
@@ -540,8 +594,8 @@
           "publishedAt": "2026-12-21T11:03:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.913,
-          "contribution": 0.0017
+          "recency": 0.901,
+          "contribution": 0.0016
         },
         {
           "outlet": "UA.NEWS",
@@ -551,7 +605,7 @@
           "publishedAt": "2026-12-21T10:56:31.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.913,
+          "recency": 0.901,
           "contribution": 0.0005
         },
         {
@@ -562,19 +616,8 @@
           "publishedAt": "2026-12-21T10:46:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.912,
-          "contribution": 0.007
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "tier": 4,
-          "headline": "Tottenham 'strike agreement' for Richarlison transfer exit as £10m deal gets green light",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUU1azBKQVVMMUUtc2hpa0ZnbnlscEVlbEhVR0Rqa3AxS2Q5ZUhSRG9SQjZIMFZQRmlKMU9OTWUwRE00N3RBYlMxUmQ2d3Z2YXh4OVF1U1BuZWs4QmZjdmNaZ0N0bUZGUW1vLVhLZk5OME5pSy1Xd3FXRVRzTlBnWXlsTXpmZGxOZG1xZkRyS3ZfM0tPaEI2aQ?oc=5",
-          "publishedAt": "2026-12-21T10:28:19.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.912,
-          "contribution": 0.0005
+          "recency": 0.901,
+          "contribution": 0.0065
         },
         {
           "outlet": "Digg",
@@ -584,7 +627,7 @@
           "publishedAt": "2026-12-21T10:13:48.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.911,
+          "recency": 0.899,
           "contribution": 0.0005
         },
         {
@@ -595,8 +638,19 @@
           "publishedAt": "2026-12-20T12:01:03.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.848,
-          "contribution": 0.0152
+          "recency": 0.837,
+          "contribution": 0.0124
+        },
+        {
+          "outlet": "Sky Sports",
+          "tier": 1,
+          "headline": "Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk | Football News",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaVpTblpLWnlfekNJUmlTT1FCTmIyelhZWExhRlhULXhJd0tSdG54dlF0VFU3MDFUTEU3NlZGQUQ5cmpwSWtMNEZ4dVhmeGZ5UDhzX3JCZmhISDBuOFk0SDNjMFZweUZ5QkJTZmRiUzZjVk1TbkwxanN6WlprLTQwcDExMVZhYXlmUEZXODVNZWxjNHA4OE9LRDRIb0t2UkdfUGg2YVNHUm55aFpYYUNIcXU3cTRjWlNNQ25CaGg3MGVIa2dpOW1DTW5Mbll4XzdoeVZwcnIyYmM0bjBYTFY0VkFGY0hILW9xMjYwcjZBNzRKSUdCVTV4V281SkFLdUdtRGlPYjIyOVhZZ3VqV0hYbVpB?oc=5",
+          "publishedAt": "2026-12-20T08:00:00.000Z",
+          "stage": "Named in a roundup",
+          "cooler": null,
+          "recency": 0.826,
+          "contribution": 0.0056
         },
         {
           "outlet": "Football365",
@@ -606,30 +660,8 @@
           "publishedAt": "2026-12-19T13:42:07.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.79,
-          "contribution": 0.0014
-        },
-        {
-          "outlet": "TEAMtalk",
-          "tier": 3,
-          "headline": "Everton to miss out on Richarlison return with Tottenham star in advanced talks for alternative switch",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWFiTDl1WHBSaGJhem5USDlPTVlSRW1XU2VFd3hJMEJQRGhFRkR2d0dpTmVJR0tfMVRTdDhfU1NTSkZUc3lzaFpqQVRJZ0ZCc2xnSTN3TDY2c2dqaVJZY0ozb0Z6T0tfaWRiLTFBRUJzTDBLY0o1QXdJVjRkX0FGemY2TXpJa2diTzJJQkRpRHREVEdPV0E?oc=5",
-          "publishedAt": "2026-12-19T12:54:50.000Z",
-          "stage": "Advanced talks",
-          "cooler": "Cooling",
-          "recency": 0.788,
-          "contribution": -0.0402
-        },
-        {
-          "outlet": "Yahoo Sports",
-          "tier": 3,
-          "headline": "Roberto De Zerbi provides update on Tottenham exile Richarlison amid Man Utd links",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmVrdktlZkQ2cXY0NkhUR3V0bndjYWZzdmtWYkEwcm1Da0tJTmM1SEdkR0laX2R1TGNsVGFkYVVRaHRaNkVfMGlEemZvRzg0a3RLT3pkR0FfRzZDTGFMN2Y5RVpzVy1HM2JIUFlyY3JaWExyYkwybXFCanB1MmhhTUJKRU5xc3U0SVRqYnhBbzN6b3cyVTBVUTJB?oc=5",
-          "publishedAt": "2026-12-19T08:34:18.000Z",
-          "stage": "Interest / link",
-          "cooler": null,
-          "recency": 0.777,
-          "contribution": 0.0126
+          "recency": 0.779,
+          "contribution": 0.0013
         },
         {
           "outlet": "Evening Standard",
@@ -639,8 +671,8 @@
           "publishedAt": "2026-12-17T11:41:39.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.673,
-          "contribution": 0.0245
+          "recency": 0.664,
+          "contribution": 0.0196
         },
         {
           "outlet": "The Sun",
@@ -650,28 +682,24 @@
           "publishedAt": "2026-12-10T08:00:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.388,
-          "contribution": 0.0034
+          "recency": 0.383,
+          "contribution": 0.0032
         }
       ],
-      "latestAt": "2026-12-22T14:43:44.000Z",
+      "latestAt": "2026-12-22T19:22:06.000Z",
       "earliestAt": "2026-11-23T08:00:00.000Z",
-      "heuristicProbability": 95,
+      "heuristicProbability": 93,
       "llm": {
         "adjustment": 0,
-        "note": "Richarlison has agreed to join Trabzonspor from Tottenham.",
+        "note": "Richarlison has reportedly agreed to join Trabzonspor, with Tottenham negotiating his departure.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
       "confirmedAt": null,
       "previousProbability": 38,
-      "change": 57,
+      "change": 55,
       "isNew": false,
       "history": [
-        {
-          "t": 1795664186261,
-          "p": 18
-        },
         {
           "t": 1795712350252,
           "p": 19
@@ -907,6 +935,81 @@
         {
           "t": 1797952746805,
           "p": 95
+        },
+        {
+          "t": 1797967430225,
+          "p": 93
+        }
+      ]
+    },
+    {
+      "id": "out-andy-robertson",
+      "player": "Andy Robertson",
+      "direction": "in",
+      "directionConfidence": 1,
+      "clubs": [
+        "Liverpool"
+      ],
+      "probability": 25,
+      "logit": -1.7289,
+      "done": false,
+      "confirmedBy": [],
+      "stage": {
+        "id": "mention",
+        "label": "Mentioned only",
+        "value": 0.05
+      },
+      "cooler": null,
+      "breakdown": {
+        "prior": -1.75,
+        "evidenceSum": 0.0211,
+        "corroboration": 0,
+        "distinctOutlets": 2,
+        "tier1Outlets": 0,
+        "totalArticles": 2,
+        "confirmedFloorApplied": false
+      },
+      "evidence": [
+        {
+          "outlet": "Yahoo Sports",
+          "tier": 3,
+          "headline": "'Some people forget' - Tottenham star Andy Robertson hints at the real reason behind emotional Liverpool exit after nine years at Anfield",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU1ZUWdvdDlGTXBvZ1NLQXh1bWtxRVZQN0JaX3FIRFZRUmo5bjhYREhoTEZvZ2FXQ09WenhSclN5YzVWWWRna1dlcm80bnl1RnV3b2ZiMk1sa2tCeEFVaGJndmpNcFZ4cm5id0hFdEc3Y1AzV29COEJ6cXpzcVBMVy1XX1VqalVXRXZNN2Z3Y0xURlU?oc=5",
+          "publishedAt": "2026-12-22T10:14:43.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.971,
+          "contribution": 0.0165
+        },
+        {
+          "outlet": "Football Insider",
+          "tier": 2,
+          "headline": "Andy Robertson is secretly proving to be an astute Tottenham signing, the data proves why",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXVia3VXdmxtNENZcjBUTGtEWTFtUWphM1QzMnZvbFBMZGhNamVndUhPb3ZGUFBwbGlxX1lRLTRfZUt4TVU2ZHNtaU53VGdBUE1KSXJZdnk1c0RkSk9TMk8zdWdOazJtNE94R3pCbFpCUk9XUEhNTWowNS1HTk5xNWZDQkl5OGF0U2owUFRab19uaFV2MTRTb0xQMlBKOTBJZkJBSzZrVktGdkFGT29wZ3AxQi0wSkdrN1JkYVhjM2ZRUVJYN2pVMTc3eFJwUWdQZ0YzM0s3VWc?oc=5",
+          "publishedAt": "2026-12-02T10:00:00.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.208,
+          "contribution": 0.0046
+        }
+      ],
+      "latestAt": "2026-12-22T10:14:43.000Z",
+      "earliestAt": "2026-12-02T10:00:00.000Z",
+      "heuristicProbability": 15,
+      "llm": {
+        "adjustment": 10,
+        "note": "Robertson is described as an established Tottenham signing after leaving Liverpool.",
+        "renamedFrom": null,
+        "redirectedFrom": "out"
+      },
+      "confirmedAt": null,
+      "previousProbability": 25,
+      "change": 0,
+      "isNew": true,
+      "history": [
+        {
+          "t": 1797967430225,
+          "p": 25
         }
       ]
     },
@@ -919,7 +1022,7 @@
         "Boca Juniors"
       ],
       "probability": 16,
-      "logit": -1.6739,
+      "logit": -1.675,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -930,7 +1033,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0761,
+        "evidenceSum": 0.075,
         "corroboration": 0,
         "distinctOutlets": 2,
         "tier1Outlets": 0,
@@ -946,8 +1049,8 @@
           "publishedAt": "2026-12-20T10:49:01.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.845,
-          "contribution": 0.0575
+          "recency": 0.834,
+          "contribution": 0.0567
         },
         {
           "outlet": "Football Insider",
@@ -957,8 +1060,8 @@
           "publishedAt": "2026-12-20T08:35:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.839,
-          "contribution": 0.0186
+          "recency": 0.828,
+          "contribution": 0.0183
         }
       ],
       "latestAt": "2026-12-20T10:49:01.000Z",
@@ -1026,6 +1129,10 @@
         {
           "t": 1797952746805,
           "p": 16
+        },
+        {
+          "t": 1797967430225,
+          "p": 16
         }
       ]
     },
@@ -1039,7 +1146,7 @@
         "Arsenal"
       ],
       "probability": 15,
-      "logit": -1.2003,
+      "logit": -1.2112,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1050,11 +1157,11 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.2997,
+        "evidenceSum": 0.2888,
         "corroboration": 0.25,
-        "distinctOutlets": 6,
+        "distinctOutlets": 5,
         "tier1Outlets": 1,
-        "totalArticles": 6,
+        "totalArticles": 5,
         "confirmedFloorApplied": false
       },
       "evidence": [
@@ -1066,8 +1173,8 @@
           "publishedAt": "2026-12-22T10:05:39.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.983,
-          "contribution": 0.0169
+          "recency": 0.971,
+          "contribution": 0.0167
         },
         {
           "outlet": "football.london",
@@ -1077,8 +1184,8 @@
           "publishedAt": "2026-12-21T21:48:34.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.945,
-          "contribution": 0.0837
+          "recency": 0.933,
+          "contribution": 0.0826
         },
         {
           "outlet": "The New York Times",
@@ -1088,8 +1195,8 @@
           "publishedAt": "2026-12-21T21:45:02.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.945,
-          "contribution": 0.1796
+          "recency": 0.933,
+          "contribution": 0.1772
         },
         {
           "outlet": "Yahoo",
@@ -1099,8 +1206,8 @@
           "publishedAt": "2026-12-21T21:14:36.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.944,
-          "contribution": 0.0062
+          "recency": 0.931,
+          "contribution": 0.0072
         },
         {
           "outlet": "Football365",
@@ -1110,27 +1217,16 @@
           "publishedAt": "2026-12-19T14:59:50.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.793,
-          "contribution": 0.0045
-        },
-        {
-          "outlet": "Goal.com",
-          "tier": 2,
-          "headline": "‘Perfect place’ - Ollie Watkins given Tottenham transfer advice by Jermain Defoe as England striker sees Premier League return from Saudi Arabia speculated on",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb2xJNDJJSWZ1V292N3F0TS1ZMGstYWVEVVdFTU81ai03ODFEdGV5UHZ5bng0VG9Xbzlab0VJbFhfUVE3TFRaN0JINGU3M1IzZE45NWw0d2RhQ0NQeWJkM0FaZmh6ZG9USDRmdTNqN3JXNjM2a0ZHSjNPRzhHT0dSYzVxaXVGQmg4QUFoejdiUHo0SGJjeE9ONDg3YmV2ZDZpR1lpTm9jUzk5Ui1vYmZjMlpCQXB3YzVNdDB0Yjd2ZHYxZVVhRFlDSU5LZ2pIRWMxWXdLNUlzZXpZSXdWMWVGZWZpVlFGUmJmSWhZ?oc=5",
-          "publishedAt": "2026-12-16T13:30:01.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.626,
-          "contribution": 0.0088
+          "recency": 0.783,
+          "contribution": 0.0051
         }
       ],
       "latestAt": "2026-12-22T10:05:39.000Z",
-      "earliestAt": "2026-12-16T13:30:01.000Z",
+      "earliestAt": "2026-12-19T14:59:50.000Z",
       "heuristicProbability": 23,
       "llm": {
         "adjustment": -8,
-        "note": "Tottenham interest is reported, but Watkins says he does not want a Premier League move.",
+        "note": "Tottenham retain interest, but Watkins reportedly does not want a Premier League move.",
         "renamedFrom": null,
         "redirectedFrom": null
       },
@@ -1226,6 +1322,10 @@
         {
           "t": 1797952746805,
           "p": 15
+        },
+        {
+          "t": 1797967430225,
+          "p": 15
         }
       ]
     },
@@ -1236,7 +1336,7 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 15,
-      "logit": -1.7241,
+      "logit": -1.7244,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1247,7 +1347,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0259,
+        "evidenceSum": 0.0256,
         "corroboration": 0,
         "distinctOutlets": 4,
         "tier1Outlets": 0,
@@ -1263,8 +1363,8 @@
           "publishedAt": "2026-12-22T10:03:56.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.983,
-          "contribution": 0.0056
+          "recency": 0.97,
+          "contribution": 0.0055
         },
         {
           "outlet": "Evening Standard",
@@ -1274,8 +1374,8 @@
           "publishedAt": "2026-12-14T11:14:54.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.533,
-          "contribution": 0.0165
+          "recency": 0.526,
+          "contribution": 0.0163
         },
         {
           "outlet": "TEAMtalk",
@@ -1285,7 +1385,7 @@
           "publishedAt": "2026-12-03T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.226,
+          "recency": 0.223,
           "contribution": 0.0021
         },
         {
@@ -1296,7 +1396,7 @@
           "publishedAt": "2026-12-03T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.226,
+          "recency": 0.223,
           "contribution": 0.0017
         }
       ],
@@ -1314,10 +1414,6 @@
       "change": -2,
       "isNew": false,
       "history": [
-        {
-          "t": 1795055783944,
-          "p": 18
-        },
         {
           "t": 1795088824909,
           "p": 18
@@ -1553,6 +1649,135 @@
         {
           "t": 1797952746805,
           "p": 15
+        },
+        {
+          "t": 1797967430225,
+          "p": 15
+        }
+      ]
+    },
+    {
+      "id": "in-cody-gakpo",
+      "player": "Cody Gakpo",
+      "direction": "in",
+      "directionConfidence": 0.3,
+      "clubs": [],
+      "probability": 15,
+      "logit": -1.7206,
+      "done": false,
+      "confirmedBy": [],
+      "stage": {
+        "id": "mention",
+        "label": "Mentioned only",
+        "value": 0.05
+      },
+      "cooler": null,
+      "breakdown": {
+        "prior": -1.75,
+        "evidenceSum": 0.0294,
+        "corroboration": 0,
+        "distinctOutlets": 2,
+        "tier1Outlets": 0,
+        "totalArticles": 2,
+        "confirmedFloorApplied": false
+      },
+      "evidence": [
+        {
+          "outlet": "Spurs Web",
+          "tier": 4,
+          "headline": "Cody Gakpo labels Tottenham ‘a very good team’ after Roberto De Zerbi’s transfer hint",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGZ3VlhrV0h6akNtSElEQ2pDdHRfSFBQNk1wa2tTSzN1NjJZX1FSa04weF9tVDhDdkxlelpQMlF4XzVzdXBsVkhKNHBtV2lDTjkwc1JLelVCMUFpZks2Y1dya2VQRk1lTndWN2tXdktTVUY1empQUm1KRmxXVFlQV3BZRW9KVFpWR1prRTZpX2Q0bmVkVHh0Sk1HakE5TVNTTXhPRFJBcFpZZGpOVTY5U2lmU3NzLU1pNTRyZg?oc=5",
+          "publishedAt": "2026-12-20T15:00:00.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.845,
+          "contribution": 0.0048
+        },
+        {
+          "outlet": "football.london",
+          "tier": 2,
+          "headline": "Roberto De Zerbi gets response from Cody Gakpo as Tottenham transfer discussed",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUNRdFRsVEEza2ZuNTd6UEpSN04zejJseVIyVU5MWjFrVndWSGgyUVhjbFFBaGZvc2hFUTNWTGdoNHBoclBrYl9FZjBwQmhTRVpDYVItVlFiUy05Q1c5UURrazFBcjVxb0tfMmlDLVZPZDdiTkp1aGV6T2JPTGtZUERTUGxHN2Q2c0l0a3o0dmR2U0F1WU05Q9IBngFBVV95cUxQbDc2TXRNOUhkNW9LTFlVYlZVc1F4QnAtTlNlZ2R0ZlZkRk1kU2tTNEdCQi1uRVVCNERSSTFva0J2SXNjM3ZuOG1NVjQtMmtONDRVR0NKQnUwUlJ0LWlYWVZ3cEluc2Q3SF8wRV9HSzFENUlsSWhoZjFVT2p2LXoxMF8xNzZtWXl3YVRValllNndqWGlwTVVGSmZaTE9wdw?oc=5",
+          "publishedAt": "2026-12-19T19:43:14.000Z",
+          "stage": "Mentioned only",
+          "cooler": null,
+          "recency": 0.795,
+          "contribution": 0.0246
+        }
+      ],
+      "latestAt": "2026-12-20T15:00:00.000Z",
+      "earliestAt": "2026-12-19T19:43:14.000Z",
+      "heuristicProbability": 15,
+      "llm": {
+        "adjustment": 0,
+        "note": "Gakpo has responded to Tottenham transfer speculation, but no advanced move is reported.",
+        "renamedFrom": null,
+        "redirectedFrom": null
+      },
+      "confirmedAt": null,
+      "previousProbability": 15,
+      "change": 0,
+      "isNew": false,
+      "history": [
+        {
+          "t": 1797615847092,
+          "p": 4
+        },
+        {
+          "t": 1797631518010,
+          "p": 4
+        },
+        {
+          "t": 1797657691740,
+          "p": 5
+        },
+        {
+          "t": 1797682872262,
+          "p": 5
+        },
+        {
+          "t": 1797707284903,
+          "p": 5
+        },
+        {
+          "t": 1797724472448,
+          "p": 7
+        },
+        {
+          "t": 1797743470916,
+          "p": 7
+        },
+        {
+          "t": 1797794525279,
+          "p": 15
+        },
+        {
+          "t": 1797812817973,
+          "p": 15
+        },
+        {
+          "t": 1797849864913,
+          "p": 15
+        },
+        {
+          "t": 1797887208409,
+          "p": 15
+        },
+        {
+          "t": 1797907331927,
+          "p": 15
+        },
+        {
+          "t": 1797934959592,
+          "p": 15
+        },
+        {
+          "t": 1797952746805,
+          "p": 15
+        },
+        {
+          "t": 1797967430225,
+          "p": 15
         }
       ]
     },
@@ -1567,7 +1792,7 @@
         "Manchester City"
       ],
       "probability": 15,
-      "logit": -1.728,
+      "logit": -1.7283,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1578,7 +1803,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.022,
+        "evidenceSum": 0.0217,
         "corroboration": 0,
         "distinctOutlets": 2,
         "tier1Outlets": 0,
@@ -1594,8 +1819,8 @@
           "publishedAt": "2026-12-18T20:57:44.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.748,
-          "contribution": 0.0043
+          "recency": 0.739,
+          "contribution": 0.0042
         },
         {
           "outlet": "Goal.com",
@@ -1605,8 +1830,8 @@
           "publishedAt": "2026-12-15T08:34:48.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.571,
-          "contribution": 0.0177
+          "recency": 0.563,
+          "contribution": 0.0175
         }
       ],
       "latestAt": "2026-12-18T20:57:44.000Z",
@@ -1714,115 +1939,9 @@
         {
           "t": 1797952746805,
           "p": 15
-        }
-      ]
-    },
-    {
-      "id": "in-cody-gakpo",
-      "player": "Cody Gakpo",
-      "direction": "in",
-      "directionConfidence": 0.3,
-      "clubs": [],
-      "probability": 15,
-      "logit": -1.725,
-      "done": false,
-      "confirmedBy": [],
-      "stage": {
-        "id": "mention",
-        "label": "Mentioned only",
-        "value": 0.05
-      },
-      "cooler": null,
-      "breakdown": {
-        "prior": -1.75,
-        "evidenceSum": 0.025,
-        "corroboration": 0,
-        "distinctOutlets": 1,
-        "tier1Outlets": 0,
-        "totalArticles": 1,
-        "confirmedFloorApplied": false
-      },
-      "evidence": [
-        {
-          "outlet": "football.london",
-          "tier": 2,
-          "headline": "Roberto De Zerbi gets response from Cody Gakpo as Tottenham transfer discussed",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUNRdFRsVEEza2ZuNTd6UEpSN04zejJseVIyVU5MWjFrVndWSGgyUVhjbFFBaGZvc2hFUTNWTGdoNHBoclBrYl9FZjBwQmhTRVpDYVItVlFiUy05Q1c5UURrazFBcjVxb0tfMmlDLVZPZDdiTkp1aGV6T2JPTGtZUERTUGxHN2Q2c0l0a3o0dmR2U0F1WU05Q9IBngFBVV95cUxQbDc2TXRNOUhkNW9LTFlVYlZVc1F4QnAtTlNlZ2R0ZlZkRk1kU2tTNEdCQi1uRVVCNERSSTFva0J2SXNjM3ZuOG1NVjQtMmtONDRVR0NKQnUwUlJ0LWlYWVZ3cEluc2Q3SF8wRV9HSzFENUlsSWhoZjFVT2p2LXoxMF8xNzZtWXl3YVRValllNndqWGlwTVVGSmZaTE9wdw?oc=5",
-          "publishedAt": "2026-12-19T19:43:14.000Z",
-          "stage": "Mentioned only",
-          "cooler": null,
-          "recency": 0.805,
-          "contribution": 0.025
-        }
-      ],
-      "latestAt": "2026-12-19T19:43:14.000Z",
-      "earliestAt": "2026-12-19T19:43:14.000Z",
-      "heuristicProbability": 15,
-      "llm": {
-        "adjustment": 0,
-        "note": "Gakpo’s response is reported in the context of a Tottenham transfer discussion.",
-        "renamedFrom": null,
-        "redirectedFrom": null
-      },
-      "confirmedAt": null,
-      "previousProbability": 15,
-      "change": 0,
-      "isNew": false,
-      "history": [
-        {
-          "t": 1797615847092,
-          "p": 4
         },
         {
-          "t": 1797631518010,
-          "p": 4
-        },
-        {
-          "t": 1797657691740,
-          "p": 5
-        },
-        {
-          "t": 1797682872262,
-          "p": 5
-        },
-        {
-          "t": 1797707284903,
-          "p": 5
-        },
-        {
-          "t": 1797724472448,
-          "p": 7
-        },
-        {
-          "t": 1797743470916,
-          "p": 7
-        },
-        {
-          "t": 1797794525279,
-          "p": 15
-        },
-        {
-          "t": 1797812817973,
-          "p": 15
-        },
-        {
-          "t": 1797849864913,
-          "p": 15
-        },
-        {
-          "t": 1797887208409,
-          "p": 15
-        },
-        {
-          "t": 1797907331927,
-          "p": 15
-        },
-        {
-          "t": 1797934959592,
-          "p": 15
-        },
-        {
-          "t": 1797952746805,
+          "t": 1797967430225,
           "p": 15
         }
       ]
@@ -1834,7 +1953,7 @@
       "directionConfidence": 0.3,
       "clubs": [],
       "probability": 15,
-      "logit": -1.719,
+      "logit": -1.7194,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1845,7 +1964,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.031,
+        "evidenceSum": 0.0306,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 0,
@@ -1861,8 +1980,8 @@
           "publishedAt": "2026-12-22T15:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.999,
-          "contribution": 0.031
+          "recency": 0.986,
+          "contribution": 0.0306
         }
       ],
       "latestAt": "2026-12-22T15:00:00.000Z",
@@ -1962,6 +2081,10 @@
         {
           "t": 1797952746805,
           "p": 15
+        },
+        {
+          "t": 1797967430225,
+          "p": 15
         }
       ]
     },
@@ -1974,7 +2097,7 @@
         "Manchester United"
       ],
       "probability": 15,
-      "logit": -1.7434,
+      "logit": -1.7435,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -1985,7 +2108,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0066,
+        "evidenceSum": 0.0065,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 0,
@@ -2001,8 +2124,8 @@
           "publishedAt": "2026-12-10T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.388,
-          "contribution": 0.0066
+          "recency": 0.383,
+          "contribution": 0.0065
         }
       ],
       "latestAt": "2026-12-10T08:00:00.000Z",
@@ -2025,6 +2148,10 @@
         },
         {
           "t": 1797952746805,
+          "p": 15
+        },
+        {
+          "t": 1797967430225,
           "p": 15
         }
       ]
@@ -2063,7 +2190,7 @@
           "publishedAt": "2026-12-03T08:00:00.000Z",
           "stage": "Mentioned only",
           "cooler": null,
-          "recency": 0.226,
+          "recency": 0.223,
           "contribution": 0.0038
         }
       ],
@@ -2096,6 +2223,10 @@
         {
           "t": 1797952746805,
           "p": 15
+        },
+        {
+          "t": 1797967430225,
+          "p": 15
         }
       ]
     },
@@ -2106,7 +2237,7 @@
       "directionConfidence": 1,
       "clubs": [],
       "probability": 12,
-      "logit": -1.7197,
+      "logit": -1.7201,
       "done": false,
       "confirmedBy": [],
       "stage": {
@@ -2117,7 +2248,7 @@
       "cooler": null,
       "breakdown": {
         "prior": -1.75,
-        "evidenceSum": 0.0303,
+        "evidenceSum": 0.0299,
         "corroboration": 0,
         "distinctOutlets": 1,
         "tier1Outlets": 0,
@@ -2133,8 +2264,8 @@
           "publishedAt": "2026-12-04T08:00:00.000Z",
           "stage": "Interest / link",
           "cooler": null,
-          "recency": 0.244,
-          "contribution": 0.0303
+          "recency": 0.241,
+          "contribution": 0.0299
         }
       ],
       "latestAt": "2026-12-04T08:00:00.000Z",
@@ -2217,6 +2348,10 @@
         },
         {
           "t": 1797952746805,
+          "p": 12
+        },
+        {
+          "t": 1797967430225,
           "p": 12
         }
       ]
