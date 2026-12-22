@@ -6,6 +6,8 @@
 // anon / publishable key only — never the service_role or secret key, which
 // would let anyone bypass those rules.
 window.POKER_DICE_SUPABASE = {
-  url: '',
-  key: '',
+  url: '//yixfktdoriqndgzgdbfo.supabase.co',
+  key: 'sb_publishable_XaJ6Bp_MxkHGKJivxM3WRw_V0R-nnMs',
 };
+
+
