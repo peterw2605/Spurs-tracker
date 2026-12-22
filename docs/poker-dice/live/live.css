@@ -1,0 +1,68 @@
+/* Additions to ../style.css for the shared game: connection state, messages,
+   and the entry sheet while a move is on its way to the database. */
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.status::before {
+  content: '';
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--tie);
+}
+
+.status[data-state='live'] {
+  color: var(--good);
+}
+
+.status[data-state='live']::before {
+  background: var(--good);
+}
+
+.notice {
+  max-width: 1100px;
+  margin: 0.75rem auto 0;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid rgba(245, 196, 81, 0.5);
+  border-radius: 12px;
+  background: rgba(245, 196, 81, 0.12);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+/* The notice sits inside the page gutter on narrow screens. */
+@media (max-width: 1132px) {
+  .notice {
+    margin-inline: 1rem;
+  }
+}
+
+.setup-actions {
+  flex-wrap: wrap;
+}
+
+.hint a {
+  color: var(--accent);
+}
+
+.sheet-error {
+  margin: 0.75rem 0 0;
+  color: var(--bad);
+  font-size: 0.9rem;
+}
+
+.sheet-panel.saving .option,
+.sheet-panel.saving #sheet-clear {
+  opacity: 0.5;
+  cursor: progress;
+}

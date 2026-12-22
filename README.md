@@ -243,3 +243,36 @@ where a player lands exactly on the others' average.
 The game lives in `localStorage`, so a card survives a reload or a locked
 phone. There is no build step, no data, and no network call — it does not touch
 the transfer tracker.
+
+### The live version
+
+`docs/poker-dice/live/` (at `/poker-dice/live/`) is the same card shared across
+every phone at the table: one game at a time, public, no login. Anyone with the
+link can score any cell and the others see it within a second. Undo takes back
+the last change from any phone, and says whose it is before it does.
+
+The game lives in a [Supabase](https://supabase.com) project, in one row of one
+table. Visitors can read it, and change it only through three database functions
+that accept nothing but a legal move in the current game — see
+`supabase/poker-dice.sql`. The single-phone page above is untouched and still
+works with no connection.
+
+**Setting it up**
+
+1. Create a free project at supabase.com.
+2. In its **SQL Editor**, run the whole of `supabase/poker-dice.sql`.
+3. Under **Project Settings → API**, copy the **Project URL** and the
+   **anon / publishable** key into `docs/poker-dice/live/config.js`. Both are
+   public by design — every visitor's browser receives them. Never use the
+   `service_role` / secret key there.
+
+Until step 3 is done, the page says it is not connected and links to the
+single-phone card.
+
+Free Supabase projects are paused after a week without activity. A paused
+project is restored from its dashboard in a minute or two; until then the live
+page cannot load the game.
+
+The scoring rules exist in three places — both pages' `app.js` and
+`poker_dice_points_ok` in the SQL — and a rule change has to be made in all of
+them.
