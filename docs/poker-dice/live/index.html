@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Poker Dice Live</title>
+    <meta name="description" content="Shared poker dice scorecard — every phone at the table sees the scores as they go in." />
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Poker Dice Live" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="../icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../icon.svg" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="live.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-row">
+        <h1>Poker Dice</h1>
+        <span class="status" id="status" data-state="connecting" role="status">Connecting…</span>
+        <div class="masthead-actions">
+          <button id="share" class="icon-button" type="button" title="Share link" aria-label="Share the link to this game">
+            &#x2197;
+          </button>
+          <button id="undo" class="icon-button" type="button" title="Undo last change" aria-label="Undo the last change, from any phone" disabled>
+            &#x21b6;
+          </button>
+          <button id="new-game" class="icon-button" type="button" title="New game" aria-label="New game" disabled>
+            &#x21bb;
+          </button>
+        </div>
+      </div>
+      <p class="subtitle" id="subtitle">Loading the game…</p>
+    </header>
+
+    <p class="notice" id="notice" role="alert" hidden></p>
+
+    <!-- Shown until the Supabase project is filled in, in config.js. -->
+    <main id="not-configured" class="setup" hidden>
+      <h2>Not connected yet</h2>
+      <p class="hint" id="not-configured-text">
+        This page needs a Supabase project before it can share a game. Until then,
+        <a href="../">the single-phone scorecard</a> works as before.
+      </p>
+    </main>
+
+    <!-- Setup: when there is no game yet, and when someone starts a new one. -->
+    <main id="setup" class="setup" hidden>
+      <h2>Who's playing?</h2>
+      <ol class="player-inputs" id="player-inputs"></ol>
+      <div class="setup-actions">
+        <button id="add-player" class="button ghost" type="button">+ Add player</button>
+        <button id="start-game" class="button primary" type="button">Start game</button>
+        <button id="cancel-setup" class="button ghost" type="button" hidden>Cancel</button>
+      </div>
+      <p class="hint">
+        Starting a game puts it on every phone that has this page open. Each player fills
+        every row once per column, and a combination served in one throw is worth five more.
+      </p>
+    </main>
+
+    <!-- Game: the scorecards. -->
+    <main id="game" class="game" hidden>
+      <nav class="leaderboard" id="leaderboard" aria-label="Totals"></nav>
+      <div class="cards" id="cards"></div>
+      <p class="hint" id="progress"></p>
+      <details class="rules">
+        <summary>Scoring</summary>
+        <ul>
+          <li><b>9s</b> 1 point per die, <b>10s</b> 2, <b>jacks</b> 3, <b>queens</b> 4, <b>kings</b> 5, <b>aces</b> 6.</li>
+          <li><b>Straight</b> 20, <b>full house</b> 30, <b>poker</b> 40, <b>grande</b> 50, <b>shit</b> 10.</li>
+          <li><b>Served</b> — a combination rolled in one throw — scores 5 more: 25, 35, 45, 55, 15.</li>
+          <li>The three columns all score the same; each is one pass over the card.</li>
+          <li>Any cell can be crossed out for 0 when nothing fits.</li>
+          <li>Anyone with the link can score any cell. Undo takes back the last change, whoever made it.</li>
+        </ul>
+        <p class="legend-intro">Once every player has filled the same cell, it is coloured:</p>
+        <ul class="legend">
+          <li><span class="swatch tie"></span> everyone level</li>
+          <li><span class="swatch above"></span> above the others' average</li>
+          <li><span class="swatch below"></span> below the others' average</li>
+        </ul>
+      </details>
+    </main>
+
+    <!-- Entry sheet: opens on tapping a cell. -->
+    <div id="sheet" class="sheet" hidden>
+      <div class="sheet-backdrop" data-close></div>
+      <div class="sheet-panel" id="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+        <div class="sheet-head">
+          <div>
+            <h2 id="sheet-title">Score</h2>
+            <p class="sheet-sub" id="sheet-sub"></p>
+          </div>
+          <button class="icon-button" type="button" data-close aria-label="Close">&times;</button>
+        </div>
+        <div class="sheet-options" id="sheet-options"></div>
+        <p class="sheet-error" id="sheet-error" role="alert" hidden></p>
+        <button class="button ghost wide" type="button" id="sheet-clear" hidden>Clear this cell</button>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"
+      integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p"
+      crossorigin="anonymous"
+    ></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
